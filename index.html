@@ -248,8 +248,8 @@ const ads=[
 }
 </script>
 <script>
-// Checkout da Lowify: cole aqui os links de cada plano (o dono cria os produtos na Lowify)
-const CHECKOUT={mensal:'',anual:''};
+// Checkout da Kiwify: links de cada plano
+const CHECKOUT={mensal:'https://pay.kiwify.com.br/bYKFfmL',anual:'https://pay.kiwify.com.br/VKOmFCb'};
 document.querySelectorAll('[data-checkout]').forEach(a=>{const u=CHECKOUT[a.dataset.checkout];if(u){a.href=u;}else{a.href='https://wa.me/5537996620552?text='+encodeURIComponent('Oi, Wagner! Vi o site e quero o '+(a.dataset.checkout==='anual'?'GoldTV Anual.':'Plano GoldTV mensal.'));}});
 </script>
 </body>
