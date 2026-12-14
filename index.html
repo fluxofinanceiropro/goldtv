@@ -1,98 +1,816 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GoldTV · Sua TV pronta, só com canais e apps oficiais</title>
-<meta name="description" content="A GoldTV deixa a sua TV, TV box ou celular pronta com canais grátis e aplicativos oficiais, e cuida dela todo mês pelo WhatsApp. Atendimento 100% online, no Brasil todo.">
-<meta property="og:title" content="GoldTV · Sua TV pronta, só com canais e apps oficiais">
-<meta property="og:image" content="midia/vsl-capa.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-campo="titulo_pagina">GoldTV · Sua TV pronta, só com canais e apps oficiais</title>
+  <meta name="description" content="O Wagner deixa a sua TV pronta, só com canais grátis e aplicativos oficiais, e todo mês avisa no WhatsApp o que chegou. R$ 39,90 por mês, sem fidelidade, 7 dias de garantia.">
+  <meta name="site-versao" content="2026-12-14 v2 (VSL 01)">
+  <meta property="og:title" content="GoldTV · Sua TV pronta, só com canais e apps oficiais">
+  <meta property="og:description" content="O Wagner deixa a sua TV pronta, só com canais grátis e aplicativos oficiais. R$ 39,90 por mês, sem fidelidade, 7 dias de garantia.">
+  <meta property="og:image" content="https://fluxofinanceiropro.github.io/goldtv/img/vsl-capa.jpg">
+  <link rel="canonical" href="https://fluxofinanceiropro.github.io/goldtv/">
+  <meta name="theme-color" content="#070605">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito+Sans:wght@400;600;700&family=Doto:wght@400&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0c0b09;--panel:#16140f;--line:#2c271b;--ink:#f6f1e4;--soft:#c9c0aa;--gold:#e2b13c;--gold2:#f4d27a;--green:#25d366}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.08;margin:0 0 .4em}
-h1{font-size:clamp(34px,5.4vw,56px)}h2{font-size:clamp(28px,3.8vw,42px)}h3{font-size:24px}
-p{margin:0 0 1em}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-.note{background:#2a2312;color:var(--gold2);font-size:14px;text-align:center;padding:8px 16px}
-nav.tabs{position:sticky;top:0;z-index:5;background:rgba(12,11,9,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-nav.tabs .wrap{display:flex;align-items:center;gap:8px;min-height:64px;flex-wrap:wrap}
-.logo{font:800 26px "Baloo 2";color:var(--gold);margin-right:auto}
-.tab{font:700 16px "Nunito Sans";color:var(--soft);background:none;border:1px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer;text-decoration:none}
-.tab[aria-current=true]{background:var(--gold);color:#1b1503;border-color:var(--gold)}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:#06210f;font:800 19px "Nunito Sans";border-radius:14px;padding:16px 26px;min-height:56px;text-decoration:none;border:0;cursor:pointer}
-.btn:focus-visible,.tab:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
-section{padding:72px 0;border-bottom:1px solid var(--line)}
-.gold{color:var(--gold)}
-.hero{padding:48px 0 64px;background:radial-gradient(900px 500px at 75% 30%,#3a2c0b 0,transparent 65%)}
-.hero .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
-.ask{color:var(--gold2);font-weight:700;margin-bottom:10px}
-.sub{color:var(--soft);font-size:20px;max-width:34em}
-.tv{position:relative;background:#050505;border:10px solid #222;border-radius:18px;aspect-ratio:16/9;box-shadow:0 30px 80px #0009,0 0 0 2px #3b331f;display:grid;place-items:center;overflow:hidden}
-.tv svg{width:100%;height:100%}
-.tv:after{content:"";position:absolute;left:50%;bottom:-34px;width:30%;height:22px;transform:translateX(-50%);background:#222;border-radius:0 0 10px 10px}
-.vlabel{font-size:14px;color:var(--soft);margin-top:44px;text-align:center}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;counter-reset:s}
-.step{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px;position:relative}
-.step b{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--gold);color:#1b1503;font:800 26px "Baloo 2";margin-bottom:14px}
-ul.ok{list-style:none;padding:0;margin:0;display:grid;gap:12px}
-ul.ok li{padding-left:36px;position:relative}
-ul.ok li:before{content:"";position:absolute;left:0;top:6px;width:22px;height:22px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-8' fill='none' stroke='%231b1503' stroke-width='3'/%3E%3C/svg%3E") center/16px no-repeat}
-table{width:100%;border-collapse:collapse}
-th,td{padding:14px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-th{font-family:"Baloo 2";font-size:20px}
-.vs td:first-child{color:var(--soft)}.vs td:last-child{color:var(--gold2);font-weight:700}
-.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:28px}
-.plan{background:var(--panel);border:2px solid var(--line);border-radius:22px;padding:30px}
-.plan.main{border-color:var(--gold)}
-.price{font:800 52px "Baloo 2";color:var(--gold);line-height:1}
-.price small{font-size:20px;color:var(--soft)}
-.seal{display:flex;gap:18px;align-items:center;background:#1f1a0e;border:1px dashed var(--gold);border-radius:18px;padding:22px;margin-top:28px}
-.seal i{flex:none;display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:var(--gold);color:#1b1503;font:800 30px/1 "Baloo 2";text-align:center;font-style:normal}
-.seal i small{display:block;font-size:13px}
-details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px}
-summary{font-weight:700;cursor:pointer;min-height:28px}
-details p{margin:12px 0 0;color:var(--soft)}
-.fill{background:#3a2c0b;color:var(--gold2);border-radius:6px;padding:0 6px;font-size:.9em}
-footer{padding:40px 0 60px;color:var(--soft);font-size:15px}
-.center{text-align:center}
-/* anúncios */
-.ads{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:26px;padding:40px 0 70px}
-.ad{background:#fff;color:#1c1e21;border-radius:12px;overflow:hidden;font:15px/1.45 system-ui,sans-serif;box-shadow:0 10px 30px #0007}
-.ad .hd{display:flex;gap:10px;align-items:center;padding:12px}
-.ad .av{width:40px;height:40px;border-radius:50%;background:#0c0b09;display:grid;place-items:center;color:var(--gold);font:800 15px "Baloo 2"}
-.ad .nm{font-weight:700}.ad .sp{font-size:12px;color:#65676b}
-.ad .tx{padding:0 12px 10px}
-.ad .im{aspect-ratio:4/5;background:#0c0b09;position:relative;overflow:hidden}
-.ad .im svg{width:100%;height:100%;display:block}
-.ad .ft{display:flex;align-items:center;gap:10px;background:#f0f2f5;padding:10px 12px}
-.ad .ft div{flex:1}
-.ad .ft small{display:block;color:#65676b;font-size:12px}
-.ad .ft b{display:block}
-.ad .cta{background:#e4e6eb;border-radius:6px;padding:8px 12px;font-weight:700;white-space:nowrap}
-.tag{display:inline-block;background:#2a2312;color:var(--gold2);border-radius:999px;padding:4px 12px;font-size:13px;margin:0 0 8px}
-[hidden]{display:none!important}
-.vslbox{position:relative;display:grid;justify-items:center}
-.phone{width:min(330px,80vw);aspect-ratio:9/16;border:12px solid #111;border-radius:38px;overflow:hidden;background:#000;box-shadow:0 30px 80px #000a,0 0 0 2px #3b331f}
-.phone video{width:100%;height:100%;display:block;object-fit:cover}
-.mascote svg{display:block;width:100%;height:auto;overflow:visible}
-.hero-m{position:absolute;right:-60px;bottom:20px;width:250px}
-.duo{display:flex;justify-content:center;align-items:flex-end;gap:0}.duo .mascote{width:46%}
-.mini{width:120px;float:right;margin:-30px -10px 0 0}.mid{width:180px;margin:0 auto 10px}
-.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px;padding:20px 0 10px}
-.vids figure{margin:0}.vids video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#000;display:block}
-.vids figcaption,.imgs figcaption{font-size:15px;color:var(--soft);margin-top:8px}
-.imgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px;padding:10px 0 60px}.imgs figure{margin:0}.imgs img{width:100%;border-radius:14px;display:block}
-.bon img{width:100%;border-radius:16px}
-@media(max-width:820px){.hero-m{right:0;width:130px;bottom:60px}}
-@media(max-width:820px){.hero .grid{grid-template-columns:1fr}section{padding:52px 0}}
-@media(prefers-reduced-motion:no-preference){.pulse{animation:p 2.4s infinite}@keyframes p{50%{transform:scale(1.06)}}}
+/* ==========================================================================
+   DESIGN SYSTEM · Página de vendas com VSL (Black Friday)
+   Página de vendas escura de oferta por tempo limitado: barra com contador no topo, primeira dobra com
+   VSL vertical, comparação de preço (normal × oferta), bônus, assistente com IA, módulos, oferta com
+   preço, professor, garantia e dúvidas, atendimento no WhatsApp e barra fixa de compra no celular.
+
+   Tokens:      cores (cor principal laranja = cor_principal; claro, escuro e degradê derivam dela),
+                fundo preto com pontinhos, folha clara, fonte, raio, curva de movimento
+   Fontes:      Arimo (texto e títulos) e Doto (tags .selo-p e aviso de som), do Google Fonts
+   Componentes: .btn (--oferta, --zap, --bloco, --curto), .titulo, .texto, .selo-p (tag antes dos títulos), .marca-texto, .selos, .marca-bf,
+                .halo, .vsl, .pilha (os "anos" de acesso), .chat, .oferta__combo
+   Seções:      .barra, .topo (VSL), .fitas, .compara, .bonus, .ia, .jornada (módulos), .oferta, .prof,
+                .faq (garantia e dúvidas), .final, .rodape, .fixo
+   Animações:   entrada escalonada do topo ([data-sobe]), revelar ao rolar ([data-revela]), números que
+                contam ([data-conta]), conversa digitada ([data-chat]), osciloscópio do bônus ([data-onda]),
+                fitas correndo ([data-fita]), reflexo do botão de oferta, contador ([data-relogio]),
+                marca-texto que se desenha nos títulos (.marca-texto), cursor ponto + anel (.cursor),
+                bordas do card da oferta que brilham na direção do mouse ([data-brilho]),
+                fundo líquido em WebGL na hero e na oferta ([data-liquido])
+   ========================================================================== */
+
+:root {
+  --preto: #070605;
+  --carvao: #110f0d;
+  --chapa: #1a1714;
+  --linha: rgba(255, 240, 228, .1);
+  --papel: #f7f3ee;
+  --cinza: #a9a097;
+  --cinza-2: #776f67;
+  --claro: #f3f0eb;
+  --tinta: #14110f;
+  --tinta-2: #625a52;
+  /* Cor principal · o aluno troca cor_principal; claro, escuro e degradê saem dela */
+  --cor-principal: #e2b13c;                 /* data-campo="cor_principal": botões, destaques, contador, fitas, brilhos */
+  --laranja: var(--cor-principal);
+  --laranja-claro: color-mix(in srgb, var(--cor-principal) 72%, #fff);
+  --laranja-escuro: color-mix(in srgb, var(--cor-principal) 82%, #000);
+  --grad: linear-gradient(180deg, color-mix(in srgb, var(--cor-principal) 85%, #fff) 0%, var(--cor-principal) 48%, color-mix(in srgb, var(--cor-principal) 88%, #000) 100%);
+  --sobre-principal: #170a03;             /* texto em cima da cor principal */
+  --verde: #22b25a;
+  --verde-escuro: #15863f;
+  --fonte: "Nunito Sans", "Helvetica Neue", Arial, sans-serif;
+  --fonte-titulo: "Baloo 2", "Nunito Sans", sans-serif;
+  --fonte-tag: "Doto", ui-monospace, monospace;   /* tags antes dos títulos (fonte de pontinhos) */
+  --barra: 44px;
+  --raio: 28px;
+  --lado: 24px;
+  --suave: cubic-bezier(.2, .7, .1, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 24px; }
+body {
+  margin: 0;
+  background-color: var(--preto);
+  background-image: radial-gradient(rgba(255, 240, 228, .055) 1px, transparent 1.3px);
+  background-size: 24px 24px;
+  background-repeat: repeat;
+  background-attachment: fixed;            /* casa com os pontinhos por cima do fundo líquido */
+  color: var(--papel);
+  font-family: var(--fonte);
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  padding-bottom: 76px;
+}
+main { overflow-x: clip; }
+img { max-width: 100%; height: auto; display: block; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+s { text-decoration-thickness: 1px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.laranja { color: var(--laranja); }
+
+.caixa { width: 100%; max-width: 1280px; margin-inline: auto; padding-inline: 5%; }
+.caixa--estreita { max-width: 760px; }
+.centro { display: flex; justify-content: center; margin-top: 40px; }
+.secao { position: relative; padding-block: 80px; text-align: center; }
+
+/* Pontinhos por cima do fundo líquido (o canvas fica atrás, em z-index -1).
+   Usam background-attachment: fixed, como no body, para casarem com os do resto da página. */
+.topo::before, .oferta::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(rgba(255, 240, 228, .07) 1px, transparent 1.3px);
+  background-size: 24px 24px;
+  background-attachment: fixed;
+  -webkit-mask-image: radial-gradient(130% 100% at 50% 50%, #000 55%, transparent 100%);
+          mask-image: radial-gradient(130% 100% at 50% 50%, #000 55%, transparent 100%);
+}
+
+.titulo {
+  font-size: clamp(29px, 7.6vw, 48px);
+  line-height: 1.1;
+  letter-spacing: -.03em;
+  font-weight: 600;
+  text-wrap: balance;
+  max-width: 20ch; margin-inline: auto;
+}
+.titulo em { font-style: normal; color: var(--laranja); }
+.titulo--menor { font-size: clamp(26px, 6.6vw, 38px); }
+.sobre { color: var(--cinza); font-size: 18px; margin-bottom: 8px; }
+.texto { color: #cdc4bb; margin: 18px auto 0; max-width: 52ch; text-wrap: pretty; }
+.texto strong { color: var(--papel); }
+/* Tag antes dos títulos: pílula escura com fonte de pontinhos (Doto) e um ponto na cor principal */
+.selo-p {
+  display: inline-flex; align-items: center; gap: 9px; margin-bottom: 18px; padding: 7px 16px 7px 13px; border-radius: 999px;
+  font: 400 14px/1.2 var(--fonte-tag); letter-spacing: .08em; text-transform: uppercase; color: var(--papel);
+  border: 1px solid #252525; background: radial-gradient(circle at 50% 50%, #090909 0%, #151515 100%);
+}
+.selo-p::before { content: ""; flex: none; width: 6px; height: 6px; border-radius: 50%; background: var(--laranja); box-shadow: 0 0 10px var(--laranja); }
+
+.btn {
+  position: relative; isolation: isolate; overflow: hidden;
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 58px; padding: 16px 32px;
+  border: 0; border-radius: 999px; cursor: pointer;
+  font: 600 16px/1.1 var(--fonte); letter-spacing: .01em; text-decoration: none;
+  transition: transform .25s var(--suave), box-shadow .25s var(--suave), filter .2s;
+  -webkit-tap-highlight-color: transparent;
+}
+.btn svg { flex: none; transition: transform .25s var(--suave); }
+.btn:hover svg { transform: translateX(4px); }
+.btn:active { transform: scale(.98); }
+.btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.btn[disabled] { filter: saturate(.6) brightness(.85); cursor: progress; }
+.btn--oferta {
+  color: #fff; background: var(--grad); text-shadow: 0 1px 2px rgba(0, 0, 0, .25);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .4), 0 0 0 1px color-mix(in srgb, var(--laranja) 50%, transparent), 0 12px 40px -8px color-mix(in srgb, var(--laranja) 75%, transparent);
+}
+.btn--oferta:hover { transform: translateY(-2px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .4), 0 0 0 1px color-mix(in srgb, var(--laranja) 60%, transparent), 0 18px 52px -8px color-mix(in srgb, var(--laranja) 90%, transparent); }
+.btn--oferta::after {
+  content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: -40%; width: 28%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .5), transparent);
+  transform: skewX(-20deg); animation: reflexo 4s ease-in-out infinite;
+}
+@keyframes reflexo { 0%, 60% { left: -40%; } 100% { left: 130%; } }
+.btn--zap {
+  color: #fff; background: linear-gradient(180deg, #2bc566 0%, var(--verde) 50%, var(--verde-escuro) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3), 0 12px 36px -10px rgba(34, 178, 90, .75);
+}
+.btn--zap:hover { transform: translateY(-2px); }
+.btn--bloco { width: 100%; }
+.btn--curto { min-height: 46px; padding: 12px 20px; font-size: 14px; white-space: nowrap; }
+
+.barra {
+  position: sticky; top: 0; z-index: 50; overflow: hidden; isolation: isolate;
+  min-height: var(--barra);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 2px 20px;
+  padding: 6px 12px;
+  background: linear-gradient(45deg, #151515 0%, #060606 100%);
+  border-bottom: 1px solid color-mix(in srgb, var(--laranja) 25%, transparent);
+  color: var(--papel); font-weight: 700; font-size: clamp(14px, 1.2vw, 17.6px); line-height: 1.2; text-transform: uppercase;
+}
+.barra::after { content: ""; position: absolute; inset: 0 auto 0 0; z-index: -1; width: 40%; pointer-events: none; transform: translateX(-120%);
+  background: linear-gradient(105deg, rgba(255, 255, 255, 0) 0%, color-mix(in srgb, var(--laranja-claro) 18%, transparent) 45%, rgba(255, 255, 255, .28) 50%, color-mix(in srgb, var(--laranja-claro) 18%, transparent) 55%, rgba(255, 255, 255, 0) 100%); }
+@media (prefers-reduced-motion: no-preference) { .barra::after { animation: brilho 4s ease-in-out infinite; } }
+@keyframes brilho { 0% { transform: translateX(-120%); } 45%, 100% { transform: translateX(260%); } }
+.barra__txt { margin: 0; font: inherit; text-transform: uppercase; white-space: nowrap; }
+.relogio { display: flex; gap: 12px; text-transform: none; }
+.relogio > span { white-space: nowrap; }
+.relogio b { font-size: 1.25em; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--laranja); }
+.rl--ms { min-width: 4.4em; }
+.barra__aviso { margin: 0; font-weight: 700; text-transform: none; white-space: nowrap; }
+.barra.is-fim .relogio { opacity: .5; }
+
+.topo { position: relative; overflow: hidden; isolation: isolate; padding-bottom: 56px; text-align: center; }
+.topo__logo { width: 148px; margin: 0 auto 14px; filter: drop-shadow(0 8px 24px rgba(0, 0, 0, .9)); }
+
+.titulo-topo {
+  font-size: clamp(34px, 10vw, 46px); line-height: 1.1; letter-spacing: -.035em; font-weight: 700;
+  text-wrap: balance; margin-inline: auto;
+}
+.titulo-topo__apoio { display: block; max-width: 40ch; margin: 14px auto 0; font-size: clamp(17px, 4.6vw, 22px); line-height: 1.4; letter-spacing: -.01em; font-weight: 400; color: #d6cdc4; text-wrap: balance; }
+.titulo-topo__apoio strong { color: var(--papel); font-weight: 700; }
+
+/* Marca-texto: traço de caneta marca-texto atrás do trecho, desenhado da esquerda para a direita.
+   Use <span class="marca-texto">trecho</span> dentro de qualquer título. */
+.marca-texto { position: relative; z-index: 0; white-space: nowrap; }
+.marca-texto::before {
+  content: ""; position: absolute; z-index: -1; left: -.14em; right: -.14em; top: .5em; bottom: .02em;
+  background: linear-gradient(100deg, transparent 0, color-mix(in srgb, var(--laranja) 88%, transparent) .18em, color-mix(in srgb, var(--laranja) 78%, transparent) 60%, color-mix(in srgb, var(--laranja) 90%, transparent) calc(100% - .2em), transparent 100%);
+  border-radius: .1em .35em .14em .4em / .3em .2em .35em .2em;
+  transform: rotate(-1.2deg) skewX(-10deg); transform-origin: left center;
+}
+.folha .marca-texto::before { background: linear-gradient(100deg, transparent 0, color-mix(in srgb, var(--laranja) 48%, transparent) .18em, color-mix(in srgb, var(--laranja) 40%, transparent) 60%, color-mix(in srgb, var(--laranja) 50%, transparent) calc(100% - .2em), transparent 100%); }
+.js .marca-texto::before { transform: rotate(-1.2deg) skewX(-10deg) scaleX(0); transition: transform .9s var(--suave) .45s; }
+.js .is-vista .marca-texto::before, .js .is-vista.marca-texto::before { transform: rotate(-1.2deg) skewX(-10deg); }
+.js .titulo-topo .marca-texto::before { transition: none; animation: marca-texto .9s var(--suave) 1s forwards; }
+@keyframes marca-texto { to { transform: rotate(-1.2deg) skewX(-10deg); } }
+.topo__apoio { margin: 16px auto 0; max-width: 34ch; font-size: 18px; line-height: 1.45; color: #d6cdc4; }
+.topo__apoio strong { color: var(--papel); }
+
+.selos {
+  display: inline-flex; align-items: center; margin-top: 22px; padding: 10px 18px; border-radius: 999px;
+  border: 1px solid var(--linha); background: rgba(17, 15, 13, .7);
+  font-size: 14px; color: var(--cinza); white-space: nowrap;
+}
+.selos span + span::before { content: ""; display: inline-block; width: 4px; height: 4px; margin: 0 9px 3px; border-radius: 50%; background: var(--laranja); }
+.selos b { color: var(--papel); }
+
+.topo__acao { margin-top: 26px; display: grid; justify-items: center; gap: 14px; }
+.topo__acao .btn { width: 100%; max-width: 400px; }
+.topo__prazo { font-size: 14px; color: var(--cinza); }
+.topo__prazo strong { color: var(--papel); }
+
+.aviso {
+  margin: 26px auto 0; max-width: 520px; padding: 24px; text-align: center;
+  border: 1px solid color-mix(in srgb, var(--laranja) 40%, transparent); border-radius: var(--raio);
+  background: rgba(26, 14, 8, .8);
+  display: grid; gap: 12px; color: #dcd2c8; font-size: 16px;
+}
+.aviso strong { color: var(--papel); }
+.aviso__titulo { font-size: 21px; line-height: 1.2; font-weight: 600; letter-spacing: -.02em; color: var(--papel); text-wrap: balance; }
+.aviso__titulo span { color: var(--laranja); }
+
+.fitas { position: relative; z-index: 3; height: 176px; overflow: hidden; margin: -64px 0 0; pointer-events: none; }
+.fita { position: absolute; left: -6vw; width: 112vw; top: 52px; overflow: hidden; }
+.fita--a { background: var(--grad); color: var(--sobre-principal); transform: rotate(-3.2deg); z-index: 2; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), inset 0 -2px 0 rgba(120, 30, 0, .35); }
+.fita--b { background: linear-gradient(180deg, #221c17, #120f0c); color: var(--laranja-claro); transform: rotate(3.2deg); filter: blur(.7px); opacity: .96; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .06); }
+.fita__trilho { display: flex; align-items: center; gap: 22px; width: max-content; padding: 13px 9px; animation: corre var(--tempo, 30s) linear infinite; }
+.fita--b .fita__trilho { animation-direction: reverse; }
+.fita span { font-size: 20px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; }
+.fita i { flex: none; width: 38px; height: 18px; background: repeating-linear-gradient(110deg, currentColor 0 4px, transparent 4px 10px); }
+@keyframes corre { to { transform: translateX(calc(var(--passo, 50%) * -1)); } }
+
+.folha { background: var(--claro); color: var(--tinta); border-radius: 36px; margin-inline: 8px; }
+.folha .titulo em { color: var(--laranja-escuro); }
+.folha .texto { color: var(--tinta-2); }
+.folha .texto strong { color: var(--tinta); }
+.folha .caixa { padding-inline: 5%; }
+
+.duelo { display: grid; gap: 16px; margin: 40px auto 0; max-width: 1040px; text-align: left; }
+.duelo__col { border-radius: var(--raio); padding: 24px; }
+.duelo__col--normal { background: #e6e1da; color: var(--tinta-2); }
+.duelo__col--bf { background: var(--preto); color: var(--papel); box-shadow: 0 0 0 1px color-mix(in srgb, var(--laranja) 55%, transparent), 0 30px 60px -30px color-mix(in srgb, var(--laranja-escuro) 70%, transparent); }
+.duelo__cab { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+.duelo__rotulo { font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.duelo__col--bf .duelo__rotulo { color: var(--laranja-claro); }
+.duelo__linhas { display: grid; }
+.duelo__linhas div { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; min-height: 64px; padding: 14px 0; border-top: 1px solid rgba(20, 17, 15, .1); }
+.duelo__linhas div:first-child { border-top: 0; padding-top: 0; }
+.duelo__col--bf .duelo__linhas div { border-top-color: var(--linha); }
+.duelo__linhas dd { text-align: right; }
+.duelo__nao, .duelo__sim { display: inline-flex; align-items: center; gap: 6px; font-size: .92em; }
+.duelo__nao { color: color-mix(in srgb, var(--tinta-2) 80%, transparent); }
+.duelo__nao svg { color: var(--laranja-escuro); }
+.duelo__col--bf .duelo__sim { color: var(--papel); font-weight: 600; }
+.duelo__sim svg { color: var(--laranja); }
+.duelo__linhas dt { font-weight: 600; color: var(--tinta); }
+.duelo__col--bf .duelo__linhas dt { color: var(--papel); }
+.duelo__linhas dt small { font-weight: 400; font-size: 14px; color: var(--tinta-2); margin-left: 4px; }
+.duelo__col--bf .duelo__linhas dt small { color: var(--cinza); }
+.duelo__linhas dd { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.duelo__col--bf .duelo__linhas dd { font-weight: 600; color: var(--laranja-claro); }
+.duelo s { text-decoration-color: var(--laranja-escuro); }
+.duelo__total { margin-top: 22px; padding-top: 20px; border-top: 1px solid rgba(20, 17, 15, .12); display: grid; gap: 4px; }
+.duelo__col--bf .duelo__total { border-top-color: var(--linha); }
+.duelo__total > span { font-size: 13px; }
+.duelo__col--bf .duelo__total > span { color: var(--cinza); }
+.duelo__total s { font-size: 44px; line-height: 1.05; letter-spacing: -.035em; font-weight: 600; color: var(--tinta-2); font-variant-numeric: tabular-nums; }
+.duelo__total b { font-size: 44px; line-height: 1.05; letter-spacing: -.035em; font-variant-numeric: tabular-nums; }
+.duelo__economia { display: inline-block; margin-top: 16px; padding: 8px 16px; border-radius: 999px; background: var(--grad); color: var(--sobre-principal); font-size: 14px; }
+.duelo__col--travado { display: grid; align-content: start; }
+.duelo__trava { display: flex; align-items: center; gap: 12px; color: var(--cinza); }
+.duelo__trava svg { flex: none; color: var(--laranja); }
+.duelo__trava strong { color: var(--papel); }
+
+.pilha { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 3px; width: 62px; height: 26px; padding: 3px; border: 1.5px solid currentColor; border-radius: 8px; margin-right: 5px; opacity: .8; }
+.pilha::after { content: ""; position: absolute; right: -6px; top: 50%; width: 3px; height: 10px; margin-top: -5px; border-radius: 0 3px 3px 0; background: currentColor; }
+.pilha i { border-radius: 3px; background: transparent; transform-origin: left; }
+.pilha i.is-on { background: currentColor; }
+.pilha--bf { color: var(--laranja); opacity: 1; box-shadow: 0 0 18px -4px color-mix(in srgb, var(--laranja) 90%, transparent); }
+.pilha--bf i { background: var(--laranja); }
+
+.bonus__cartao {
+  margin: 36px auto 0; max-width: 880px; overflow: hidden; text-align: center;
+  border-radius: var(--raio); background: var(--carvao); box-shadow: 0 0 0 1px var(--linha);
+  display: grid;
+}
+.painel { position: relative; background: #0b0908; overflow: hidden; aspect-ratio: 1.18; }
+.painel::before { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 0;
+  background-image: linear-gradient(rgba(255, 240, 228, .035) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 240, 228, .035) 1px, transparent 1px);
+  background-size: 28px 28px; -webkit-mask-image: radial-gradient(70% 70% at 50% 55%, #000 20%, transparent 80%); mask-image: radial-gradient(70% 70% at 50% 55%, #000 20%, transparent 80%); }
+.painel__palco { position: absolute; inset: 0 0 15%; display: grid; place-items: center; }
+.painel__foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.painel .escopo { position: absolute; left: 0; right: 0; bottom: 0; height: 15%; min-height: 44px; background: linear-gradient(180deg, transparent, rgba(11, 9, 8, .92) 55%); overflow: hidden; z-index: 2; }
+.painel .escopo svg { position: absolute; left: 6%; top: 18%; width: 88%; height: 70%; overflow: visible; opacity: .9; }
+.painel .escopo { color: var(--laranja-claro); }
+.escopo__onda { fill: none; stroke: url(#g-onda); stroke-width: 2.4; stroke-linecap: round; vector-effect: non-scaling-stroke; filter: drop-shadow(0 0 6px color-mix(in srgb, var(--laranja) 80%, transparent)); }
+.escopo__onda--b { stroke: rgba(255, 240, 228, .26); stroke-width: 1.2; filter: none; stroke-dasharray: 5 6; }
+.bonus__txt { padding: 28px 24px 32px; }
+.bonus__txt h3 { font-size: clamp(24px, 6.2vw, 32px); line-height: 1.12; letter-spacing: -.025em; text-wrap: balance; }
+.bonus__txt p { margin: 14px auto 0; color: #cdc4bb; max-width: 46ch; }
+
+.ia { padding-top: 24px; }
+.ia__grade { display: grid; gap: 36px; }
+.chat { text-align: left; border-radius: var(--raio); background: var(--carvao); overflow: hidden; box-shadow: 0 0 0 1px var(--linha); max-width: 480px; width: 100%; margin-inline: auto; }
+.chat__topo { display: flex; align-items: center; gap: 12px; padding: 16px 20px; background: var(--chapa); }
+.chat__avatar { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; background: var(--grad); color: var(--sobre-principal); }
+.chat__nome { font-weight: 600; font-size: 16px; line-height: 1.2; }
+.chat__nome small { display: flex; align-items: center; gap: 6px; font-weight: 400; font-size: 12px; color: var(--cinza); margin-top: 2px; }
+.chat__nome small i { width: 7px; height: 7px; border-radius: 50%; background: var(--verde); box-shadow: 0 0 0 0 rgba(34, 178, 90, .7); animation: pulso 2s infinite; }
+@keyframes pulso { 70% { box-shadow: 0 0 0 7px rgba(34, 178, 90, 0); } 100% { box-shadow: 0 0 0 0 rgba(34, 178, 90, 0); } }
+.chat__corpo { display: flex; flex-direction: column; gap: 10px; padding: 24px 20px; min-height: 232px; }
+.msg { max-width: 86%; padding: 12px 16px; border-radius: 18px; font-size: 15px; line-height: 1.4; }
+.msg--aluno { align-self: flex-end; background: var(--laranja); color: var(--sobre-principal); border-bottom-right-radius: 6px; }
+.msg--ia { align-self: flex-start; background: #26211d; border-bottom-left-radius: 6px; min-height: 45px; }
+.msg--pensando { display: flex; gap: 5px; align-items: center; padding: 16px; }
+.msg--pensando i { width: 7px; height: 7px; border-radius: 50%; background: var(--cinza); animation: pensa 1s infinite; }
+.msg--pensando i:nth-child(2) { animation-delay: .15s; }
+.msg--pensando i:nth-child(3) { animation-delay: .3s; }
+@keyframes pensa { 0%, 60%, 100% { transform: none; opacity: .4; } 30% { transform: translateY(-4px); opacity: 1; } }
+.chat__campo { display: flex; align-items: center; justify-content: space-between; margin: 0 16px 16px; padding: 8px 8px 8px 18px; border-radius: 999px; background: #0b0908; font-size: 14px; color: var(--cinza-2); }
+.chat__campo b { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: #26211d; color: var(--cinza); }
+.js .chat[data-chat] .msg { display: none; }
+.js .chat[data-chat] .msg.is-on { display: block; animation: entra .45s var(--suave) both; }
+.js .chat[data-chat] .msg--pensando.is-on { display: flex; }
+@keyframes entra { from { opacity: 0; transform: translateY(10px) scale(.97); } }
+/* barra piscando enquanto a resposta do assistente é digitada (não usar .cursor: é o cursor do mouse) */
+.digitando::after { content: ""; display: inline-block; width: 2px; height: 1em; margin-left: 2px; vertical-align: -2px; background: var(--laranja); animation: pisca .7s steps(1) infinite; }
+@keyframes pisca { 50% { opacity: 0; } }
+
+.oferta { overflow: hidden; isolation: isolate; }
+
+/* ===== Fundo líquido (hero e oferta) =====
+   Degradê líquido em WebGL: manchas pequenas da cor principal se movendo sobre o preto, com granulado leve, e uma ondulação
+   que segue o mouse. O JS cria o <canvas class="liquido"> dentro de cada seção com data-liquido.
+   Fica atrás de tudo (z-index -1), com transparência (--liquido-opacidade) e as bordas sumindo no fundo da página. */
+:root { --liquido-opacidade: .85; }  /* 0 = some, 1 = cor cheia (o fundo do degradê já é escuro) */
+.liquido {
+  position: absolute; inset: 0; z-index: -1; display: block; width: 100%; height: 100%; pointer-events: none;
+  opacity: 0; transition: opacity 1.2s ease;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 14%, #000 80%, transparent 100%);
+          mask-image: linear-gradient(180deg, transparent 0, #000 14%, #000 80%, transparent 100%);
+}
+.liquido.is-on { opacity: var(--liquido-opacidade); }
+.topo .liquido {
+  -webkit-mask-image: linear-gradient(180deg, #000 0, #000 70%, transparent 100%);
+          mask-image: linear-gradient(180deg, #000 0, #000 70%, transparent 100%);
+}
+.oferta::after { content: ""; position: absolute; left: 50%; bottom: -220px; width: 720px; max-width: 100%; height: 440px; transform: translateX(-50%); border-radius: 50%; background: color-mix(in srgb, var(--laranja) 26%, transparent); filter: blur(110px); pointer-events: none; }
+.oferta .caixa { position: relative; z-index: 1; }
+.oferta__palco { display: grid; justify-items: center; margin-top: 28px; }
+.oferta__combo { position: relative; width: min(100%, 760px); height: auto; margin-bottom: clamp(-32px, -4vw, -16px); filter: drop-shadow(0 18px 24px rgba(0, 0, 0, .3)); }
+.oferta__cartao {
+  position: relative; z-index: 1; width: 100%; max-width: 560px;
+  display: grid; gap: 22px; padding: 52px 20px 28px; border-radius: var(--raio);
+  background: rgba(15, 13, 11, .94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--laranja) 20%, transparent), 0 40px 90px -40px color-mix(in srgb, var(--laranja) 27%, transparent);
+}
+
+/* ===== Card da oferta · bordas que brilham na direção do mouse =====
+   O JS grava --brilho-angulo (de onde vem o mouse, a partir do centro) e --brilho-perto (0 no centro, 100 na borda).
+   ::before = borda em malha de degradê; ::after = a mesma malha por dentro, só perto das bordas; .oferta__brilho = brilho
+   que vaza para fora. Os três aparecem mais forte quanto mais perto da borda, e só no cone voltado para o mouse.
+   Ao entrar na tela o brilho dá uma volta no card (.is-animando). Cores derivadas da cor principal. */
+.oferta__cartao {
+  --brilho-sens: 30;                               /* a partir de que distância do centro o brilho de fora aparece */
+  --brilho-sens-cor: calc(var(--brilho-sens) + 20);
+  --brilho-angulo: 45deg;
+  --brilho-perto: 0;
+  --brilho-cor: var(--laranja-claro);
+  --cartao-fundo: #0f0d0b;
+  --malha:
+    radial-gradient(at 80% 55%, var(--laranja) 0, transparent 50%),
+    radial-gradient(at 69% 34%, color-mix(in srgb, var(--laranja) 60%, #ff2d6f) 0, transparent 50%),
+    radial-gradient(at 8% 6%, color-mix(in srgb, var(--laranja) 45%, #ffd36b) 0, transparent 50%),
+    radial-gradient(at 41% 38%, var(--laranja-claro) 0, transparent 50%),
+    radial-gradient(at 86% 85%, color-mix(in srgb, var(--laranja) 55%, #ffd36b) 0, transparent 50%),
+    radial-gradient(at 82% 18%, color-mix(in srgb, var(--laranja) 40%, #fff1d6) 0, transparent 50%),
+    radial-gradient(at 51% 4%, var(--laranja-escuro) 0, transparent 50%),
+    linear-gradient(var(--laranja) 0 100%);
+  isolation: isolate;
+}
+.oferta__cartao::before, .oferta__cartao::after, .oferta__brilho {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+  transition: opacity .25s ease-out;
+}
+.oferta__cartao:not(:hover):not(.is-animando)::before,
+.oferta__cartao:not(:hover):not(.is-animando)::after,
+.oferta__cartao:not(:hover):not(.is-animando) > .oferta__brilho { opacity: 0; transition: opacity .75s ease-in-out; }
+.oferta__cartao::before {                          /* borda em malha */
+  border: 1px solid transparent;
+  background: linear-gradient(var(--cartao-fundo) 0 100%), var(--malha);
+  background-clip: padding-box, border-box, border-box, border-box, border-box, border-box, border-box, border-box, border-box;
+  opacity: calc((var(--brilho-perto) - var(--brilho-sens-cor)) / (100 - var(--brilho-sens-cor)));
+  -webkit-mask-image: conic-gradient(from var(--brilho-angulo) at center, black 25%, transparent 40%, transparent 60%, black 75%);
+          mask-image: conic-gradient(from var(--brilho-angulo) at center, black 25%, transparent 40%, transparent 60%, black 75%);
+}
+.oferta__cartao::after {                           /* malha por dentro, só junto das bordas */
+  --recorte:
+    linear-gradient(black, black),
+    radial-gradient(ellipse at 50% 50%, black 40%, transparent 65%),
+    radial-gradient(ellipse at 66% 66%, black 5%, transparent 40%),
+    radial-gradient(ellipse at 33% 33%, black 5%, transparent 40%),
+    radial-gradient(ellipse at 66% 33%, black 5%, transparent 40%),
+    radial-gradient(ellipse at 33% 66%, black 5%, transparent 40%),
+    conic-gradient(from var(--brilho-angulo) at center, transparent 5%, black 15%, black 85%, transparent 95%);
+  border: 1px solid transparent;
+  background: var(--malha); background-clip: padding-box;
+  -webkit-mask-image: var(--recorte);
+  -webkit-mask-composite: source-out, source-over, source-over, source-over, source-over, source-over;
+          mask-image: var(--recorte);
+          mask-composite: subtract, add, add, add, add, add;
+  opacity: calc((var(--brilho-perto) - var(--brilho-sens-cor)) / (100 - var(--brilho-sens-cor)));
+  mix-blend-mode: soft-light;
+}
+.oferta__brilho {                                  /* brilho que vaza para fora da borda */
+  --fora: 40px;
+  inset: calc(var(--fora) * -1); z-index: 1;
+  -webkit-mask-image: conic-gradient(from var(--brilho-angulo) at center, black 2.5%, transparent 10%, transparent 90%, black 97.5%);
+          mask-image: conic-gradient(from var(--brilho-angulo) at center, black 2.5%, transparent 10%, transparent 90%, black 97.5%);
+  opacity: calc((var(--brilho-perto) - var(--brilho-sens)) / (100 - var(--brilho-sens)));
+  mix-blend-mode: plus-lighter;
+}
+.oferta__brilho::before {
+  content: ""; position: absolute; inset: var(--fora); border-radius: inherit;
+  box-shadow:
+    inset 0 0 0 1px var(--brilho-cor),
+    inset 0 0 1px 0 color-mix(in srgb, var(--brilho-cor) 60%, transparent),
+    inset 0 0 3px 0 color-mix(in srgb, var(--brilho-cor) 50%, transparent),
+    inset 0 0 6px 0 color-mix(in srgb, var(--brilho-cor) 40%, transparent),
+    inset 0 0 15px 0 color-mix(in srgb, var(--brilho-cor) 30%, transparent),
+    inset 0 0 25px 2px color-mix(in srgb, var(--brilho-cor) 20%, transparent),
+    inset 0 0 50px 2px color-mix(in srgb, var(--brilho-cor) 10%, transparent),
+    0 0 1px 0 color-mix(in srgb, var(--brilho-cor) 60%, transparent),
+    0 0 3px 0 color-mix(in srgb, var(--brilho-cor) 50%, transparent),
+    0 0 6px 0 color-mix(in srgb, var(--brilho-cor) 40%, transparent),
+    0 0 15px 0 color-mix(in srgb, var(--brilho-cor) 30%, transparent),
+    0 0 25px 2px color-mix(in srgb, var(--brilho-cor) 20%, transparent),
+    0 0 50px 2px color-mix(in srgb, var(--brilho-cor) 10%, transparent);
+}
+/* Tag no topo do card: usa o visual da .selo-p, só posicionada sobre a borda */
+.oferta__pilula { position: absolute; z-index: 2; left: 50%; top: 0; margin: 0; transform: translate(-50%, -50%); white-space: nowrap; }
+.oferta__logo { width: 138px; margin-inline: auto; }
+.oferta__lista { display: grid; text-align: left; }
+.oferta__lista li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 15px 0; border-top: 1px solid color-mix(in srgb, var(--laranja) 16%, transparent); font-size: 15.5px; line-height: 1.3; color: #d6cdc4; }
+.oferta__icone { color: var(--laranja); }
+.oferta__lista s, .oferta__total s { padding: 4px 8px; border-radius: 6px; background: #000; color: #b9b0a7; font-variant-numeric: tabular-nums; white-space: nowrap; text-decoration-color: var(--laranja); }
+.oferta__lista s { font-size: 14px; }
+.oferta__total { display: grid; justify-items: center; gap: 10px; padding-top: 24px; border-top: 1px solid color-mix(in srgb, var(--laranja) 16%, transparent); }
+.oferta__total h3 { font-size: 20px; }
+.oferta__total s { font-size: 24px; padding: 6px 12px; }
+.oferta__por { font-size: 18px; font-weight: 600; }
+.oferta__preco { display: grid; justify-items: center; gap: 6px; margin-top: -10px; }
+.oferta__parcela { display: flex; align-items: baseline; justify-content: center; gap: 8px; line-height: 1; }
+.oferta__parcela small { font-size: 20px; color: var(--papel); }
+.oferta__parcela i { font-style: normal; font-weight: 600; color: var(--laranja); }
+.oferta__parcela b { font-size: clamp(72px, 21vw, 96px); letter-spacing: -.045em; font-variant-numeric: tabular-nums; }
+.oferta__parcela b + small { margin-left: -4px; }
+.oferta__avista { font-size: 18px; color: #d6cdc4; }
+.oferta__avista b { color: var(--papel); }
+.oferta__obs { margin-top: -6px; font-size: 13px; color: var(--cinza); text-wrap: balance; }
+.oferta__obs svg { display: inline-block; margin-right: 4px; vertical-align: -2px; }
+
+.prof__grade { display: grid; gap: 32px; }
+.prof__foto { border-radius: var(--raio); overflow: hidden; max-width: 460px; width: 100%; margin-inline: auto; aspect-ratio: 4 / 4.5; }
+.prof__foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 16%; }
+.marcos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 26px auto 0; max-width: 460px; }
+.marcos li { padding: 16px 8px; border-radius: 18px; background: var(--carvao); font-size: 12px; line-height: 1.3; color: var(--cinza); text-wrap: balance; }
+.marcos b { display: block; font-size: clamp(22px, 6.4vw, 30px); line-height: 1; letter-spacing: -.03em; color: var(--papel); margin-bottom: 8px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+.garantia { display: grid; justify-items: center; gap: 20px; padding: 32px 24px; border-radius: var(--raio); background: #fff; box-shadow: 0 1px 2px rgba(20, 17, 15, .06), 0 20px 40px -24px rgba(20, 17, 15, .25); }
+.selo { position: relative; width: 132px; height: 132px; display: grid; place-items: center; }
+.selo__anel { position: absolute; inset: 0; animation: gira 24s linear infinite; }
+.selo__anel text { font: 600 15.2px var(--fonte); letter-spacing: .12em; fill: var(--laranja-escuro); }
+.selo__num { font-size: 68px; font-weight: 600; line-height: 1; letter-spacing: -.04em; color: var(--tinta); }
+@keyframes gira { to { transform: rotate(360deg); } }
+.faq__tag { margin-top: 72px; }
+.faq__lista { margin-top: 28px; text-align: left; border-top: 1px solid rgba(20, 17, 15, .14); }
+.faq details { border-bottom: 1px solid rgba(20, 17, 15, .14); }
+.faq summary { position: relative; list-style: none; cursor: pointer; padding: 20px 44px 20px 0; font-weight: 600; font-size: 17px; line-height: 1.35; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::before, .faq summary::after { content: ""; position: absolute; right: 6px; top: 50%; width: 14px; height: 1.5px; margin-top: -1px; background: var(--tinta); transition: transform .3s var(--suave); }
+.faq summary::after { transform: rotate(90deg); }
+.faq details[open] summary::after { transform: rotate(0); }
+.faq summary:focus-visible { outline: 2px solid var(--laranja-escuro); outline-offset: 4px; border-radius: 6px; }
+.faq details p { padding: 0 32px 22px 0; color: var(--tinta-2); }
+
+.final .texto { margin-bottom: 28px; }
+.rodape { padding: 32px var(--lado) 40px; display: grid; justify-items: center; gap: 12px; font-size: 13px; color: var(--cinza-2); text-align: center; }
+
+.fixo {
+  position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 55;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 8px 8px 8px 20px; border-radius: 999px;
+  background: rgba(26, 23, 20, .92); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+  box-shadow: 0 0 0 1px var(--linha), 0 20px 40px -10px #000;
+  transform: translateY(150%); transition: transform .45s var(--suave);
+}
+.fixo.is-on { transform: none; }
+.fixo p { font-size: 12px; line-height: 1.2; color: var(--cinza); }
+.fixo p b { display: block; font-size: 17px; color: var(--papel); letter-spacing: -.01em; white-space: nowrap; }
+
+
+.js [data-revela] { opacity: 0; transform: translateY(28px); transition: opacity .8s var(--suave), transform .9s var(--suave); transition-delay: var(--atraso, 0ms); }
+.js [data-revela].is-vista { opacity: 1; transform: none; }
+.js [data-sobe] { opacity: 0; transform: translateY(20px); animation: sobe .9s var(--suave) forwards; animation-delay: calc(var(--i, 0) * 120ms + 150ms); }
+@keyframes sobe { to { opacity: 1; transform: none; } }
+.js .duelo .pilha--bf i { transform: scaleX(0); transition: transform .7s var(--suave); }
+.js .duelo.is-vista .pilha--bf i { transform: none; transition-delay: .5s; }
+.js .duelo.is-vista .pilha--bf i + i { transition-delay: 1.1s; }
+
+@media (min-width: 640px) {
+  .duelo { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+  .duelo__col { padding: 32px; }
+  .folha .caixa { padding-inline: 4em; }
+  .caixa { padding-inline: 4em; }
+}
+@media (min-width: 900px) {
+  .duelo__col { padding: 44px 48px; }
+  .duelo__linhas { font-size: 19px; }
+  .duelo__linhas div { min-height: 72px; }
+  .duelo__total s, .duelo__total b { font-size: 56px; }
+}
+
+@media (min-width: 900px) {
+  :root { --lado: 40px; }
+  body { font-size: 18px; padding-bottom: 0; }
+  .fixo { display: none; }
+  .secao { padding-block: 120px; }
+  .folha { border-radius: 48px; margin-inline: 24px; }
+  .fitas { height: 250px; margin-top: -104px; }
+  .fita { top: 74px; }
+  .fita span { font-size: 30px; }
+  .fita__trilho { padding: 16px 9px; gap: 30px; }
+  .fita i { width: 54px; height: 24px; }
+
+  .topo__logo { width: 180px; margin-bottom: 24px; }
+  .titulo-topo { font-size: clamp(40px, 4.4vw, 56px); line-height: 1.1; }
+  .aviso { text-align: left; }
+
+  .bonus__cartao { grid-template-columns: 1.15fr 1fr; align-items: stretch; text-align: left; }
+  .bonus__cartao .painel { aspect-ratio: auto; min-height: 100%; }
+  .bonus__txt { padding: 48px; align-self: center; }
+  .bonus__txt p { margin-inline: 0; }
+
+  .ia__grade { grid-template-columns: 1fr 1fr; align-items: center; gap: 72px; text-align: left; }
+  .ia .titulo, .ia .texto { margin-inline: 0; }
+
+  .oferta__cartao { padding: 60px 40px 36px; }
+  .oferta__lista li { font-size: 16.5px; }
+
+  .prof__grade { grid-template-columns: minmax(0, 440px) 1fr; align-items: center; gap: 72px; text-align: left; }
+  .prof .titulo, .prof .texto, .marcos { margin-inline: 0; }
+  .marcos li { padding: 20px 16px; font-size: 13px; }
+
+  .garantia { grid-template-columns: auto 1fr; text-align: left; justify-items: start; align-items: center; gap: 40px; padding: 48px; }
+  .garantia .titulo, .garantia .texto { margin-inline: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .js [data-revela], .js [data-sobe] { opacity: 1; transform: none; }
+  .js .marca-texto::before { transform: rotate(-1.2deg) skewX(-10deg); animation: none; }
+  .fita__trilho { animation: none; }
+}
+
+b, strong, h1, h2, h3 { font-weight: 600; }
+.duelo__linhas dd small { display: block; font-size: 13px; font-weight: 400; color: var(--cinza); margin-top: 4px; }
+.jornada { background: radial-gradient(ellipse at center, #1a1511, var(--preto) 72%); }
+.jornada__logo { display: flex; justify-content: center; align-items: center; gap: 10px; font-size: 25px; margin-bottom: 24px; }
+.jornada .titulo { max-width: 26ch; }
+.curriculo { max-width: 920px; margin: 40px auto 0; border: 1px solid var(--linha); border-radius: 24px; overflow: hidden; background: #0b0a09; text-align: left; }
+.curriculo__barra { position: relative; padding: 14px 66px; background: #161310; text-align: center; font-size: 12px; color: var(--cinza); }
+.curriculo__luzes { position: absolute; display: flex; gap: 5px; left: 20px; top: 50%; transform: translateY(-50%); }
+.curriculo__nome { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; letter-spacing: .08em; }
+.curriculo__barra i { width: 6px; height: 6px; border-radius: 50%; background: #fd7556; }
+.curriculo__barra i:nth-child(2) { background: #dbb657; }
+.curriculo__barra i:nth-child(3) { background: #65a878; }
+.curriculo__lista { display: grid; gap: 12px; padding: 28px; }
+.curriculo__linha { display: flex; align-items: center; gap: 14px; background: #24201d; border: 1px solid #39312b; padding: 20px 24px; border-radius: 14px; }
+.curriculo__linha span { color: var(--laranja-claro); font-size: 14px; flex: none; }
+.curriculo__linha h3 { font-size: 18px; line-height: 1.3; }
+.curriculo__reviews { display: block; padding: 0; }
+.curriculo details { width: 100%; }
+.curriculo summary { position: relative; display: flex; align-items: center; gap: 14px; list-style: none; padding: 20px 52px 20px 24px; cursor: pointer; }
+.curriculo summary::-webkit-details-marker { display: none; }
+.curriculo summary::after { content: '+'; position: absolute; right: 24px; color: var(--laranja-claro); font-size: 24px; transition: transform .25s; }
+.curriculo details[open] summary::after { transform: rotate(45deg); }
+.curriculo summary:focus-visible { outline: 2px solid var(--laranja); outline-offset: -4px; border-radius: 14px; }
+.curriculo__carros { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 0 24px 24px; animation: entra .3s var(--suave); }
+.curriculo__carros li { display: grid; gap: 6px; padding: 16px; border-radius: 10px; background: #14110f; }
+.curriculo__bonus { border-color: color-mix(in srgb, var(--laranja) 55%, #000); background: color-mix(in srgb, var(--laranja) 12%, #0b0908); color: #f7f3ee; }
+.jornada__frase { max-width: 38ch; margin: 32px auto 0; color: #cdc4bb; }
+.jornada .centro { margin-top: 20px; }
+@media (max-width: 639px) {
+ :root { --barra: 60px; }
+ .barra { gap: 0 14px; padding: 6px 12px; }
+ .barra__txt { flex-basis: 100%; text-align: center; font-size: 13px; }
+ .relogio { gap: 9px; font-size: 12px; }
+ .rl--ms, .barra__aviso { display: none; }
+ .topo__logo { width: 140px; margin-bottom: 10px; }
+ .selos { margin-top: 16px; padding: 8px 12px; font-size: 12px; }
+ .topo__acao { margin-top: 18px; }
+ .curriculo__lista { padding: 16px; gap: 10px; }
+ .curriculo__linha, .curriculo summary { align-items: flex-start; flex-direction: column; gap: 6px; padding: 16px; }
+ .curriculo__reviews { padding: 0; }
+ .curriculo summary { padding-right: 44px; }
+ .curriculo__linha h3 { font-size: 16px; }
+ .curriculo__carros { grid-template-columns: 1fr; padding: 0 16px 16px; }
+ .duelo__linhas { font-size: 15px; }
+}
+@media (min-width: 1024px) {
+ .titulo-topo { max-width: 900px; font-size: clamp(44px, 3.9vw, 64px); line-height: 1.08; }
+}
+
+
+/* ===== Primeira dobra · VSL =====
+   Estrutura da hero do Talk Machine IA (logo › aviso de som › título › apoio › vídeo com halo › botão e selos).
+   O fundo é o da própria página: preto com pontinhos, grade de linhas (.topo::before) e brilho laranja no alto. */
+:root { --vsl-largura: 22.5rem; }
+.topo { padding: 28px 0 96px; }
+.topo::after {
+  content: ""; position: absolute; left: 50%; top: -200px; width: 960px; max-width: 160%; height: 560px; transform: translateX(-50%);
+  border-radius: 50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--laranja) 20%, transparent), transparent); pointer-events: none;
+}
+.topo__conteudo { position: relative; z-index: 1; display: grid; justify-items: center; }
+.topo__logo { margin: 0 auto; }
+.aviso-som {
+  display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; padding: 8px 16px 8px 12px; border-radius: 999px;
+  font: 400 14px/1.3 var(--fonte-tag); letter-spacing: .06em; text-transform: uppercase; color: var(--papel);
+  border: 1px solid #252525; background: radial-gradient(circle at 50% 50%, #090909 0%, #151515 100%);
+}
+.aviso-som svg { flex: none; color: var(--laranja); }
+.titulo-topo { margin-top: 16px; }
+.topo .selos { margin-top: 18px; }
+
+/* Vídeo vertical (9:16), com halo laranja atrás */
+.topo__midia { width: 100%; max-width: var(--vsl-largura); margin-top: 32px; border-radius: var(--raio); }
+.halo { position: relative; isolation: isolate; }
+.halo::before {
+  content: ""; position: absolute; inset: 6% 4%; z-index: -1; border-radius: inherit;
+  background: var(--grad); filter: blur(64px); opacity: .45; pointer-events: none;
+}
+.vsl {
+  position: relative; width: 100%; aspect-ratio: 9 / 16; overflow: hidden; border-radius: var(--raio);
+  background: linear-gradient(180deg, var(--chapa), var(--carvao));
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .45), 0 30px 80px -20px rgba(0, 0, 0, .9);
+}
+.vsl > video, .vsl > iframe, .vsl > img { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+.vsl__capa {
+  position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 16px;
+  color: var(--cinza); font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+}
+.vsl__play {
+  display: grid; place-items: center; width: 76px; aspect-ratio: 1; border-radius: 50%;
+  background: var(--grad); color: var(--sobre-principal);
+  box-shadow: 0 0 0 8px color-mix(in srgb, var(--laranja) 14%, transparent), 0 12px 40px -8px color-mix(in srgb, var(--laranja) 75%, transparent);
+  transition: transform .25s var(--suave);
+}
+.vsl__play svg { margin-left: 4px; }
+.vsl:hover .vsl__play { transform: scale(1.06); }
+
+.topo__acao { margin-top: 32px; width: 100%; }
+.garantias { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; font-size: 14px; color: var(--cinza); }
+.garantias li { display: inline-flex; align-items: center; gap: 7px; }
+.garantias svg { flex: none; color: var(--laranja); }
+
+@media (min-width: 768px) { :root { --vsl-largura: 24rem; } }
+@media (min-width: 900px) {
+  .topo { padding: 40px 0 150px; }
+  .aviso-som { margin-top: 32px; }
+  .topo__midia, .topo__acao { margin-top: 44px; }
+}
+
+/* ===== Marca em texto (no lugar da logo) ===== */
+.marca-bf { display: grid; justify-items: center; gap: 2px; margin: 0 auto; line-height: 1; text-transform: uppercase; filter: drop-shadow(0 8px 24px rgba(0, 0, 0, .9)); }
+.marca-bf span {
+  font-size: 28px; font-weight: 600; font-style: italic; letter-spacing: -.02em;
+  padding-inline: .1em;                   /* o itálico não é cortado pelo background-clip */
+  background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.marca-bf b { font-size: 14px; font-weight: 600; letter-spacing: .32em; margin-right: -.32em; color: var(--papel); }
+.marca-bf--menor span { font-size: 24px; }
+@media (min-width: 900px) { .topo .marca-bf span { font-size: 34px; } .topo .marca-bf b { font-size: 16px; } }
+
+/* ===== Bônus · presente com ondas (painel decorativo) ===== */
+.painel__icone { position: relative; display: grid; place-items: center; width: 120px; aspect-ratio: 1; border-radius: 50%; background: var(--grad); color: var(--sobre-principal); box-shadow: 0 0 0 10px color-mix(in srgb, var(--laranja) 12%, transparent), 0 20px 60px -10px color-mix(in srgb, var(--laranja) 80%, transparent); }
+.painel__icone i { position: absolute; inset: 0; border-radius: 50%; border: 1.5px solid var(--laranja-claro); animation: onda-presente 2.6s ease-out infinite; }
+.painel__icone i + i { animation-delay: 1.3s; }
+@keyframes onda-presente { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(2.3); opacity: 0; } }
+
+/* ===== Rodapé · marca em texto ===== */
+.rodape__marca { font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--cinza); }
+
+/* ===== Cursor: ponto + anel =====
+   O ponto segue o mouse na hora; o anel vem atrás, suave, e cresce sobre links e botões.
+   Só no computador (mouse); no celular e com o JS desligado fica o cursor normal.
+   Branco no fundo escuro; sobre as folhas claras (.folha) fica escuro (.is-claro). */
+:root { --cursor-cor: #fff; --cursor-anel: 34px; --cursor-ponto: 6px; }
+.cursor-ativo, .cursor-ativo * { cursor: none !important; }
+.cursor { position: fixed; left: 0; top: 0; z-index: 1000; pointer-events: none; opacity: 0; transition: opacity .25s; filter: drop-shadow(0 1px 3px rgba(0, 0, 0, .35)); }
+.cursor.is-claro { --cursor-cor: var(--tinta); filter: none; }
+.cursor.is-on { opacity: 1; }
+.cursor__ponto, .cursor__anel { position: absolute; left: 0; top: 0; border-radius: 50%; will-change: transform; }
+.cursor__ponto { width: var(--cursor-ponto); height: var(--cursor-ponto); margin: calc(var(--cursor-ponto) / -2) 0 0 calc(var(--cursor-ponto) / -2); background: var(--cursor-cor); }
+.cursor__anel { width: var(--cursor-anel); height: var(--cursor-anel); margin: calc(var(--cursor-anel) / -2) 0 0 calc(var(--cursor-anel) / -2); }
+.cursor__anel > i { display: block; width: 100%; height: 100%; border-radius: 50%; border: 1.5px solid var(--cursor-cor); transition: transform .3s var(--suave), background-color .3s var(--suave), border-color .3s; }
+.cursor__ponto { transition: opacity .2s, background-color .3s; }
+.cursor.is-link .cursor__anel > i { transform: scale(1.6); background: color-mix(in srgb, var(--cursor-cor) 15%, transparent); }
+.cursor.is-link .cursor__ponto { opacity: 0; }
+.cursor.is-clique .cursor__anel > i { transform: scale(.8); }
+.titulo, .titulo-topo, h1, h2, h3, .marca-bf span { font-family: var(--fonte-titulo); }
+.titulo-topo__apoio { font-family: var(--fonte); }
+.topo__conteudo { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 600px) { .titulo-topo .marca-texto { white-space: normal; -webkit-box-decoration-break: clone; box-decoration-break: clone; } }
+@media (max-width: 600px) { .selos { flex-wrap: wrap; justify-content: center; white-space: normal; row-gap: 4px; border-radius: 18px; } .titulo-topo { font-size: clamp(30px, 8.6vw, 40px); } }
+.vsl video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #000; }
+.oferta__avista a { color: inherit; }
+.rodape a { color: inherit; }
+
+/* ---------- Seções da copy GoldTV (acrescentadas ao modelo) ---------- */
+.gx-paras { max-width: 60ch; margin: 22px auto 0; display: grid; gap: 14px; color: #cdc4bb; text-wrap: pretty; }
+.gx-paras strong { color: var(--papel); }
+.gx-dois { display: grid; gap: 14px; max-width: 880px; margin: 34px auto 0; text-align: left; }
+.gx-cartao { border: 1px solid var(--linha); border-radius: 22px; padding: 22px 24px; background: rgba(255, 240, 228, .03); }
+.gx-cartao b { display: block; color: var(--papel); font-size: 18px; margin-bottom: 6px; }
+.gx-cartao p { margin: 0; color: #cdc4bb; }
+.gx-cartao--ouro { border-color: color-mix(in srgb, var(--laranja) 55%, transparent); background: color-mix(in srgb, var(--laranja) 9%, transparent); }
+.gx-cartao--ouro b { color: var(--laranja-claro); }
+.gx-tabela { max-width: 920px; margin: 36px auto 0; display: grid; gap: 10px; text-align: left; }
+.gx-tabela__cab { display: none; }
+.gx-linha { display: grid; gap: 8px; }
+.gx-linha > div { display: flex; gap: 10px; align-items: flex-start; padding: 14px 16px; border-radius: 16px; line-height: 1.35; }
+.gx-sem { background: #e6e1da; color: var(--tinta-2); }
+.gx-sem svg { flex: none; margin-top: 2px; color: #b4442e; }
+.gx-com { background: var(--preto); color: var(--papel); font-weight: 600; }
+.gx-com svg { flex: none; margin-top: 2px; color: var(--laranja); }
+.gx-lista { list-style: none; padding: 0; margin: 34px auto 0; max-width: 760px; display: grid; gap: 10px; text-align: left; }
+.gx-lista li { display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px; border-radius: 16px; background: #fff; color: var(--tinta); box-shadow: 0 1px 0 rgba(20, 17, 15, .06); }
+.gx-lista li svg { flex: none; margin-top: 2px; width: 22px; height: 22px; padding: 3px; border-radius: 7px; background: var(--laranja); color: var(--tinta); }
+.gx-fecho { margin: 22px auto 0; font-size: 20px; font-weight: 700; }
+.gx-aparelhos { margin: 18px auto 0; max-width: 62ch; color: var(--tinta-2); font-size: 15px; }
+.gx-agora { max-width: 760px; margin-inline: auto; border: 1px solid color-mix(in srgb, var(--laranja) 45%, transparent); border-radius: 28px; padding: 40px 24px; background: radial-gradient(120% 90% at 50% 0%, color-mix(in srgb, var(--laranja) 16%, transparent), transparent 70%); }
+@media (min-width: 768px) {
+  .gx-dois { grid-template-columns: 1fr 1fr; }
+  .gx-tabela__cab { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--tinta-2); padding-inline: 16px; }
+  .gx-linha { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---------- Celular realista com a conversa no WhatsApp (seção Atendimento) ---------- */
+.celular { position: relative; width: 320px; max-width: 100%; aspect-ratio: 9 / 19.2; margin-inline: auto; padding: 11px; border-radius: 54px;
+  background: linear-gradient(145deg, #5b5751 0%, #2b2926 22%, #1a1917 50%, #34312d 78%, #6b665f 100%);
+  box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.22), inset 0 0 0 4px #0d0c0b, 0 40px 80px -30px rgba(0,0,0,.85), 0 18px 40px -20px color-mix(in srgb, var(--laranja) 35%, transparent); }
+.celular__botao { position: absolute; width: 4px; border-radius: 3px; background: linear-gradient(90deg, #6e6962, #2c2a27); }
+.celular__botao--a { left: -3px; top: 17%; height: 6%; }
+.celular__botao--b { left: -3px; top: 26%; height: 10%; }
+.celular__botao--c { right: -3px; left: auto; top: 22%; height: 13%; background: linear-gradient(270deg, #6e6962, #2c2a27); }
+.celular__tela { position: relative; height: 100%; border-radius: 44px; overflow: hidden; background: #efeae2; display: flex; flex-direction: column; }
+.celular__status { position: relative; display: flex; align-items: center; justify-content: space-between; height: 44px; padding: 0 26px; background: #f7f8fa; color: #111; font: 600 14px/1 var(--fonte); }
+.celular__ilha { position: absolute; left: 50%; top: 10px; width: 96px; height: 27px; border-radius: 20px; background: #000; transform: translateX(-50%); }
+.celular__icones { display: flex; align-items: flex-end; gap: 2px; }
+.celular__icones i { width: 3px; background: #111; border-radius: 1px; }
+.celular__icones i:nth-child(1) { height: 5px; } .celular__icones i:nth-child(2) { height: 8px; } .celular__icones i:nth-child(3) { height: 11px; }
+.celular__icones b { width: 22px; height: 11px; margin-left: 6px; border: 1.5px solid #111; border-radius: 3px; background: linear-gradient(90deg, #111 75%, transparent 75%) padding-box; background-clip: content-box; padding: 1px; }
+.celular__barra { position: absolute; left: 50%; bottom: 7px; width: 34%; height: 4px; border-radius: 4px; background: #111; transform: translateX(-50%); opacity: .85; }
+.chat--zap { flex: 1; display: flex; flex-direction: column; max-width: none; border-radius: 0; box-shadow: none; background: #efeae2 radial-gradient(rgba(0,0,0,.035) 1px, transparent 1.2px) 0 0 / 14px 14px; color: #111b21; }
+.chat--zap .chat__topo { gap: 8px; padding: 8px 12px 10px 6px; background: #f7f8fa; color: #111b21; border-bottom: 1px solid rgba(0,0,0,.06); }
+.chat__voltar { flex: none; color: #007aff; }
+.chat__foto { flex: none; width: 38px; height: 38px; border-radius: 50%; object-fit: cover; }
+.chat--zap .chat__nome { flex: 1; min-width: 0; font-size: 15px; }
+.chat--zap .chat__nome small { color: #667781; font-size: 12px; }
+.chat__acoes { display: flex; gap: 16px; color: #007aff; }
+.chat--zap .chat__corpo { flex: 1; gap: 6px; padding: 12px 10px; min-height: 0; }
+.chat__dia { align-self: center; margin-bottom: 4px; padding: 4px 10px; border-radius: 8px; background: #fff; color: #54656f; font-size: 12px; box-shadow: 0 1px .5px rgba(11,20,26,.13); }
+.chat--zap .msg { max-width: 82%; padding: 7px 10px 8px; border-radius: 10px; font-size: 14.5px; line-height: 1.38; color: #111b21; box-shadow: 0 1px .5px rgba(11,20,26,.13); }
+.chat--zap .msg--aluno { background: #d9fdd3; border-bottom-right-radius: 10px; border-top-right-radius: 2px; }
+.chat--zap .msg--ia { background: #fff; border-bottom-left-radius: 10px; border-top-left-radius: 2px; min-height: 0; }
+.chat--zap .msg--pensando { padding: 12px 14px; }
+.chat--zap .msg--pensando i { background: #8696a0; }
+.msg__hora { display: block; margin-top: 2px; text-align: right; font-size: 11px; color: #667781; }
+.msg__hora b { color: #53bdeb; font-weight: 700; letter-spacing: -2px; }
+.chat--zap .chat__campo { display: flex; align-items: center; gap: 6px; margin: 0; padding: 8px 8px 22px; border-radius: 0; background: #f7f8fa; font-size: 15px; }
+.chat__caixa { flex: 1; display: flex; align-items: center; gap: 8px; padding: 9px 12px; border-radius: 20px; background: #fff; color: #8696a0; border: 1px solid rgba(0,0,0,.06); }
+.chat--zap .chat__campo b { width: 40px; height: 40px; border-radius: 50%; background: #25d366; color: #fff; }
+
+/* ---------- "Um mês com a GoldTV": as linhas entram uma a uma e se encaixam uma embaixo da outra ---------- */
+.curriculo__lista > .curriculo__linha:nth-child(1) { --i: 0; }
+.curriculo__lista > .curriculo__linha:nth-child(2) { --i: 1; }
+.curriculo__lista > .curriculo__linha:nth-child(3) { --i: 2; }
+.curriculo__lista > .curriculo__linha:nth-child(4) { --i: 3; }
+.curriculo__lista > .curriculo__linha:nth-child(5) { --i: 4; }
+.curriculo__lista > .curriculo__linha:nth-child(6) { --i: 5; }
+.curriculo__lista > .curriculo__linha:nth-child(7) { --i: 6; }
+.curriculo__lista > .curriculo__linha:nth-child(8) { --i: 7; }
+.curriculo__lista > .curriculo__linha:nth-child(9) { --i: 8; }
+.curriculo__lista > .curriculo__linha:nth-child(10) { --i: 9; }
+@media (prefers-reduced-motion: no-preference) {
+  .js .curriculo .curriculo__linha { opacity: 0; transform: translateY(-26px) scale(.96); }
+  .js .curriculo.is-vista .curriculo__linha { animation: encaixa .6s cubic-bezier(.2, .8, .2, 1.15) both; animation-delay: calc(var(--i, 0) * 420ms + 450ms); }
+}
+@keyframes encaixa { 0% { opacity: 0; transform: translateY(-26px) scale(.96); } 65% { opacity: 1; transform: translateY(4px) scale(1); } 100% { opacity: 1; transform: none; } }
 </style>
 <!-- Meta Pixel: Pixel Gold TV -->
 <script>
@@ -106,162 +824,906 @@ fbq('init','29662540200051734');fbq('track','PageView');
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=29662540200051734&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
-<nav class="tabs"><div class="wrap">
-  <span class="logo">GoldTV</span>
-</div></nav>
 
-<main id="v-pagina">
-<div class="hero"><div class="wrap grid">
-  <div>
-    <p class="ask">Você sabe tudo o que a sua TV tem de graça?</p>
-    <h1>Todo mês a sua TV ganha coisa nova de graça. <span class="gold">A gente te avisa onde está.</span></h1>
-    <p class="sub">O Wagner deixa a sua TV (ou a dos seus pais) pronta, com canais grátis e aplicativos oficiais. E todo mês avisa no WhatsApp o que chegou e onde passa o que você gosta. Sem depender da paciência de ninguém.</p>
-    <a class="btn pulse" href="#planos">Quero minha TV pronta</a>
+  <!-- Barra do contador removida (o dono, 2026-12-13): a GoldTV não tem oferta com prazo. O original está em _modelo-original/. -->
+
+  <main>
+
+    <!-- ================= SEÇÃO 1 · PRIMEIRA DOBRA (VSL) ================= -->
+    <header class="topo" data-liquido>
+      <div class="topo__conteudo caixa">
+        <!-- Logo em texto. Para usar a sua logo, troque o <p class="marca-bf"> por <img class="topo__logo" src="img/sua-logo.webp" width="..." height="..." alt="Sua Marca"> -->
+        <p class="marca-bf" data-sobe data-campo="logo"><span>GoldTV</span><b>Sua TV pronta</b></p>
+
+        <p class="aviso-som" data-sobe><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#ic-som"></use></svg><span data-campo="hero_aviso">Assista com o som ligado</span></p>
+
+        <h1 class="titulo-topo" data-sobe><span data-campo="hero_titulo_1">Todo mês a sua TV ganha coisa nova de graça.</span> <span class="marca-texto" data-campo="hero_destaque">A gente te avisa onde está.</span><span class="titulo-topo__apoio" data-campo="hero_apoio">O Wagner deixa a sua TV (ou a dos seus pais) pronta, com canais grátis e aplicativos oficiais. E todo mês avisa no WhatsApp o que chegou e onde passa o que você gosta. Sem depender da paciência de ninguém.</span></h1>
+        <p class="selos" data-sobe data-campo="hero_selos"><span><b>5 min</b> para configurar</span><span><b>9h às 22h</b> no WhatsApp</span><span><b>7 dias</b> de garantia</span></p>
+
+        <!-- ===== VÍDEO (VSL) =====
+             ⚠ PARA AGENTES DE IA: a thumb já está pronta, mas o vídeo ainda não foi integrado (formato vertical 9:16).
+             PERGUNTE à pessoa o link do vídeo (YouTube, Vimeo, Panda, arquivo…). Não invente link.
+             Com o link: substitua a imagem e o <div class="vsl__capa"> pelo player dentro de .vsl, ocupando a moldura inteira.
+             Para arquivo de vídeo, use poster="img/vsl-thumb.webp".
+               - YouTube: <iframe src="https://www.youtube.com/embed/ID_DO_VIDEO" title="Vídeo da oferta" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+               - Vimeo:   <iframe src="https://player.vimeo.com/video/ID_DO_VIDEO" title="Vídeo da oferta" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+               - Arquivo: <video src="video.mp4" controls playsinline preload="metadata"></video>
+             Vídeo horizontal: troque aspect-ratio de .vsl para 16 / 9 e aumente --vsl-largura (ex.: 52rem). -->
+        <div class="topo__midia halo" id="vsl" data-sobe>
+          <div class="vsl" data-campo="video">
+            <video src="img/vsl-goldtv.mp4" poster="img/vsl-capa.jpg" controls playsinline preload="none" width="720" height="1280" aria-label="Vídeo: conheça a GoldTV" data-campo="video_thumb"></video>
+          </div>
+        </div>
+
+        <div class="topo__acao" data-sobe>
+          <a class="btn btn--oferta" href="#oferta"><span data-campo="botao_texto">Quero minha TV pronta</span> <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#ic-seta"></use></svg></a>
+          <ul class="garantias" data-campo="garantias">
+            <li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#ic-cadeado"></use></svg>Pagamento seguro</li>
+            <li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#ic-raio"></use></svg>Sem fidelidade no mensal</li>
+            <li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#ic-escudo"></use></svg>7 dias de garantia</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- Fitas cruzadas; o JS repete o conteúdo até cobrir a tela -->
+    <div class="fitas" aria-hidden="true">
+      <div class="fita fita--a"><div class="fita__trilho" data-fita><span data-campo="fita_texto_1">GoldTV</span><i></i><span data-campo="fita_texto_2">Só canais e apps oficiais</span><i></i></div></div>
+      <div class="fita fita--b"><div class="fita__trilho" data-fita><span>GoldTV</span><i></i><span>Sua TV pronta</span><i></i></div></div>
+    </div>
+
+    <!-- ================= COPY GOLDTV · POR QUE A TV CONFUNDE + O QUE É ================= -->
+    <section class="secao gx-problema">
+      <div class="caixa">
+        <span class="selo-p" data-revela>Por que a TV confunde tanto</span>
+        <h2 class="titulo" data-revela>As TVs ficaram cheias de recursos, <em>mas ninguém ensina.</em></h2>
+        <div class="gx-paras" data-revela>
+          <p>Cada marca tem um menu diferente. Os canais grátis ficam escondidos. Só nas TVs Samsung de 2018 em diante, por exemplo, são <strong>mais de 120 canais grátis</strong> no Samsung TV Plus, segundo a Samsung (abril de 2026). Basta ter internet. E todo mês alguma coisa muda: um aplicativo novo, um canal que entrou, o jogo que passa num lugar diferente, uma assinatura que ficou mais cara.</p>
+          <p>Aí acontece uma de duas coisas. Ou a gente paga por coisa que nem usa, ou desiste e deixa a TV só no jornal.</p>
+          <p>E pedir ajuda toda hora para os filhos e os netos cansa, para os dois lados.</p>
+        </div>
+        <div class="gx-dois" data-revela>
+          <div class="gx-cartao gx-cartao--ouro"><b>A GoldTV deixa a sua TV pronta e cuida dela todo mês.</b><p>O Wagner configura a sua TV pelo WhatsApp ou por videochamada, ensina você a achar tudo e, todo mês, avisa o que chegou de novo e onde passa o que você gosta.</p></div>
+          <div class="gx-cartao"><b>Sem risco</b><p>No plano mensal não tem fidelidade: você cancela quando quiser, pelo próprio WhatsApp. E em qualquer plano você tem 7 dias de garantia: se não gostar, devolvemos todo o seu dinheiro.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO 2 · COMPARAÇÃO (folha clara) =================
+         Os números com data-conta "contam" de data-de até data-conta quando aparecem na tela:
+         ao trocar o preço, troque também o data-conta (e o data-de, o valor de onde começa). -->
+    <section class="secao folha compara" id="comparacao">
+      <div class="caixa">
+        <span class="selo-p" data-revela data-campo="comparacao_tag">Os planos</span>
+        <h2 class="titulo" data-revela data-campo="comparacao_titulo">Tudo isso por <span class="marca-texto">R$&nbsp;39,90 por mês.</span> Sem fidelidade.</h2>
+
+        <div class="duelo" data-revela data-duelo>
+          <article class="duelo__col duelo__col--bf">
+            <header class="duelo__cab">
+              <span class="duelo__rotulo" data-campo="especial_rotulo">Plano GoldTV mensal</span>
+              <span class="pilha pilha--bf" aria-hidden="true"><i></i><i></i></span>
+            </header>
+            <dl class="duelo__linhas">
+              <div><dt>Cancelamento</dt><dd class="laranja" data-campo="especial_linha_2">Quando quiser</dd></div>
+              <div><dt>Configuração e revisão todo mês</dt><dd class="duelo__sim" data-campo="especial_linha_3"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#ic-check"></use></svg>Incluso</dd></div>
+              <div><dt>Grupo de dicas</dt><dd class="duelo__sim" data-campo="especial_linha_4"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#ic-check"></use></svg>Incluso</dd></div>
+              <div><dt>Wagner no WhatsApp</dt><dd class="duelo__sim" data-campo="especial_linha_5"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#ic-check"></use></svg>Incluso</dd></div>
+              <div><dt>Garantia</dt><dd class="laranja" data-campo="especial_parcelas">7 dias</dd></div>
+            </dl>
+            <p class="duelo__total"><span data-campo="total_rotulo">Por mês</span><b>R$&nbsp;<span data-campo="especial_total">39,90</span></b></p>
+            <p class="duelo__economia" data-campo="economia_texto"><a href="https://pay.kiwify.com.br/bYKFfmL" data-checkout style="color:inherit"><strong>Quero minha TV pronta</strong></a></p>
+          </article>
+
+          <article class="duelo__col duelo__col--normal">
+            <header class="duelo__cab">
+              <span class="duelo__rotulo" data-campo="normal_rotulo">Prefere pagar uma vez só? GoldTV Anual</span>
+              <span class="pilha" aria-hidden="true"><i class="is-on"></i><i></i></span>
+            </header>
+            <dl class="duelo__linhas">
+              <div><dt data-campo="linha_1_rotulo">Preço</dt><dd><span data-campo="normal_linha_1">R$&nbsp;298,80</span><small> à vista</small></dd></div>
+              <div><dt data-campo="linha_2_rotulo">Sai por mês</dt><dd><span data-campo="normal_linha_2">R$&nbsp;24,90</span></dd></div>
+              <div><dt data-campo="linha_3_rotulo">Configuração e revisão todo mês</dt><dd class="duelo__sim" data-campo="normal_linha_3"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#ic-check"></use></svg>Incluso</dd></div>
+              <div><dt data-campo="linha_4_rotulo">Grupo de dicas</dt><dd class="duelo__sim" data-campo="normal_linha_4"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#ic-check"></use></svg>Incluso</dd></div>
+              <div><dt data-campo="linha_5_rotulo">Wagner no WhatsApp</dt><dd class="duelo__sim" data-campo="normal_linha_5"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#ic-check"></use></svg>Incluso</dd></div>
+            </dl>
+            <p class="duelo__total"><span data-campo="normal_total">Você paga R$&nbsp;180 a menos em 12 meses. <a href="https://pay.kiwify.com.br/VKOmFCb" data-checkout style="color:inherit;text-decoration:underline">Quero o anual</a></span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO 3 · BÔNUS ================= -->
+    <section class="secao bonus">
+      <div class="caixa">
+        <span class="selo-p" data-revela data-campo="bonus_tag">Bônus</span>
+        <p class="sobre" data-revela data-campo="bonus_sobre">Para a família toda.</p>
+        <h2 class="titulo" data-revela data-campo="bonus_titulo">E as crianças da casa <em>também ganham:</em></h2>
+
+        <article class="bonus__cartao" data-revela>
+          <!-- Painel decorativo (grade, presente com ondas e osciloscópio animado).
+               Para usar uma imagem do bônus: troque o <div class="painel__palco"> por
+               <img class="painel__foto" src="img/bonus.webp" width="1200" height="1000" alt="" loading="lazy"> -->
+          <div class="painel" data-campo="bonus_imagem">
+            <img class="painel__foto" src="img/bonus-criancas.webp" width="1200" height="900" alt="Duas crianças rindo no sofá, com pipoca, assistindo TV" loading="lazy" style="object-position:40% 50%">
+          </div>
+          <div class="bonus__txt">
+            <span class="selo-p" data-campo="bonus_selo">Bônus para a família</span>
+            <h3 data-campo="bonus_nome">Modo Criança Seguro</h3>
+            <p data-campo="bonus_descricao">Na configuração, o Wagner deixa prontos o YouTube Kids e o controle dos pais dos aplicativos oficiais que têm essa opção. Assim as crianças assistem com os filtros de idade que os próprios aplicativos oferecem, e você escolhe o que fica liberado.</p>
+          </div>
+        </article>
+
+        <div class="centro" data-revela><a class="btn btn--oferta" href="#oferta"><span data-campo="botao_texto">Quero minha TV pronta</span> <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#ic-seta"></use></svg></a></div>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO 4 · ASSISTENTE COM IA ================= -->
+    <section class="secao ia">
+      <div class="caixa ia__grade">
+        <div class="ia__txt">
+          <span class="selo-p" data-revela data-campo="ia_tag">Atendimento de verdade</span>
+          <h2 class="titulo" data-revela data-campo="ia_titulo">Bateu dúvida? <span class="marca-texto">É só chamar no WhatsApp.</span></h2>
+          <p class="texto" data-revela data-campo="ia_texto_1">Pedir ajuda toda hora para os filhos e os netos cansa, para os dois lados. Na GoldTV, quem responde é o <strong>Wagner</strong>.</p>
+          <p class="texto" data-revela data-campo="ia_texto_2">Depois que você assina, é no WhatsApp ou por videochamada, <strong>todos os dias, das 9h às 22h</strong>, inclusive domingos e feriados.</p>
+        </div>
+
+        <!-- Celular realista (só CSS, fundo transparente) com a conversa no WhatsApp.
+             A conversa é animada: a pergunta aparece, o Wagner "digita" e a resposta é escrita. -->
+        <div class="celular" data-revela>
+          <span class="celular__botao celular__botao--a" aria-hidden="true"></span>
+          <span class="celular__botao celular__botao--b" aria-hidden="true"></span>
+          <span class="celular__botao celular__botao--c" aria-hidden="true"></span>
+          <div class="celular__tela">
+            <div class="celular__status" aria-hidden="true"><span>9:41</span><span class="celular__ilha"></span><span class="celular__icones"><i></i><i></i><i></i><b></b></span></div>
+            <div class="chat chat--zap" data-chat aria-label="Exemplo de conversa com o Wagner no WhatsApp">
+              <div class="chat__topo">
+                <svg class="chat__voltar" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg>
+                <img class="chat__foto" src="img/wagner.jpg" width="40" height="40" alt="" loading="lazy">
+                <span class="chat__nome"><span data-campo="ia_nome">Wagner · GoldTV</span><small>online</small></span>
+                <span class="chat__acoes" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M3 7.5A1.5 1.5 0 0 1 4.5 6h9A1.5 1.5 0 0 1 15 7.5v9a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 3 16.5zM15 10.5l6-3.5v10l-6-3.5"/></svg><svg viewBox="0 0 24 24" width="19" height="19"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M6.6 3.5h3l1.5 4-2 1.3a11 11 0 0 0 6.1 6.1l1.3-2 4 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg></span>
+              </div>
+              <div class="chat__corpo">
+                <span class="chat__dia" aria-hidden="true">Hoje</span>
+                <p class="msg msg--aluno" data-msg><span data-campo="ia_pergunta">Wagner, onde passa o jogo do meu time hoje?</span><small class="msg__hora" aria-hidden="true">18:02 <b>✓✓</b></small></p>
+                <p class="msg msg--ia msg--pensando" data-msg aria-hidden="true"><i></i><i></i><i></i></p>
+                <p class="msg msg--ia" data-msg data-digita data-campo="ia_resposta">Já te mando o canal e o horário. Se for num aplicativo oficial, eu te mostro onde ele fica na sua TV.</p>
+              </div>
+              <div class="chat__campo" aria-hidden="true"><span class="chat__caixa"><svg viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M8.5 14.5a4.5 4.5 0 0 0 7 0M9 10h.01M15 10h.01"/></svg>Mensagem</span><b><svg viewBox="0 0 24 24" width="19" height="19"><path fill="currentColor" d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-2.1A7 7 0 0 0 19 12z"/></svg></b></div>
+            </div>
+            <span class="celular__barra" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO 5 · MÓDULOS ================= -->
+    <section class="secao jornada">
+      <div class="caixa">
+        <span class="selo-p" data-revela data-campo="modulos_tag">O que você recebe</span>
+        <h2 class="titulo" data-revela data-campo="modulos_titulo">Um mês com a <em>GoldTV</em></h2>
+        <div class="curriculo" data-revela>
+          <div class="curriculo__barra"><span class="curriculo__luzes" aria-hidden="true"><i></i><i></i><i></i></span><span class="curriculo__nome" data-campo="modulos_barra">PLANO GOLDTV</span></div>
+          <ol class="curriculo__lista">
+            <li class="curriculo__linha"><span>No começo</span><h3 data-campo="modulo_1">A sua TV configurada, com os canais grátis e os aplicativos oficiais no lugar certo.</h3></li>
+            <li class="curriculo__linha"><span>Todo mês</span><h3 data-campo="modulo_2">A revisão da TV, com o que entrou de novo.</h3></li>
+            <li class="curriculo__linha"><span>No grupo de dicas</span><h3 data-campo="modulo_3">O que estreou, onde passa o jogo e o que chegou de graça.</h3></li>
+            <li class="curriculo__linha"><span>Nas suas assinaturas</span><h3 data-campo="modulo_4">Ajuda para assinar ou cancelar o que vale a pena, na sua conta, com você digitando a senha e o cartão.</h3></li>
+            <li class="curriculo__linha"><span>No WhatsApp</span><h3 data-campo="modulo_5">O Wagner, todos os dias, das 9h às 22h, inclusive domingos e feriados.</h3></li>
+            <li class="curriculo__linha curriculo__reviews"><details><summary><span>Em 3 passos</span><h3 data-campo="modulo_grupo">O Método TV Pronta</h3></summary><ul class="curriculo__carros"><li><span>1. Descobrir</span><span data-campo="modulo_6">Pelo WhatsApp ou numa videochamada, o Wagner vê o que a sua TV já tem de graça.</span></li><li><span>2. Montar</span><span data-campo="modulo_7">Ele instala os aplicativos oficiais da loja da TV, sintoniza os canais e organiza a tela inicial do jeito que a sua família assiste.</span></li><li><span>3. Acompanhar</span><span data-campo="modulo_8">Todo mês a sua TV é revisada e a programação chega no grupo. Bateu dúvida? É só chamar no WhatsApp.</span></li></ul></details></li>
+            <li class="curriculo__linha"><span>Sempre</span><h3 data-campo="modulo_9">Tudo oficial: só aplicativos da loja da própria TV e as suas próprias contas.</h3></li>
+            <li class="curriculo__linha curriculo__bonus"><span>Bônus</span><h3 data-campo="bonus_nome">Modo Criança Seguro</h3></li>
+          </ol>
+        </div>
+        <p class="jornada__frase" data-campo="modulos_frase">A configuração leva no máximo 5 minutos. ↓</p>
+        <div class="centro" data-revela><a class="btn btn--oferta" href="#oferta"><span data-campo="botao_texto">Quero minha TV pronta</span> <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#ic-seta"></use></svg></a></div>
+      </div>
+    </section>
+
+    <!-- ================= COPY GOLDTV · SEM × COM (folha clara) ================= -->
+    <section class="secao folha gx-semcom">
+      <div class="caixa">
+        <span class="selo-p" data-revela>Sem GoldTV × com GoldTV</span>
+        <h2 class="titulo" data-revela>A TV muda e <em>alguém te avisa.</em></h2>
+        <div class="gx-tabela" data-revela>
+          <div class="gx-tabela__cab" aria-hidden="true"><span>Sem GoldTV</span><span>Com GoldTV</span></div>
+          <div class="gx-linha"><div class="gx-sem"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#ic-x"></use></svg><span><span class="sr">Sem GoldTV: </span>Menus confusos e controle que ninguém entende</span></div><div class="gx-com"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#ic-check"></use></svg><span><span class="sr">Com GoldTV: </span>Tela organizada do jeito que a família assiste</span></div></div>
+          <div class="gx-linha"><div class="gx-sem"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#ic-x"></use></svg><span><span class="sr">Sem GoldTV: </span>Pagar por assinatura que ninguém usa</span></div><div class="gx-com"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#ic-check"></use></svg><span><span class="sr">Com GoldTV: </span>Saber o que já é grátis e o que vale a pena assinar</span></div></div>
+          <div class="gx-linha"><div class="gx-sem"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#ic-x"></use></svg><span><span class="sr">Sem GoldTV: </span>Esperar o filho ter tempo para ajudar</span></div><div class="gx-com"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#ic-check"></use></svg><span><span class="sr">Com GoldTV: </span>Chamar o Wagner no WhatsApp</span></div></div>
+          <div class="gx-linha"><div class="gx-sem"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#ic-x"></use></svg><span><span class="sr">Sem GoldTV: </span>Descobrir o jogo depois que começou</span></div><div class="gx-com"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#ic-check"></use></svg><span><span class="sr">Com GoldTV: </span>A programação do mês chega no grupo</span></div></div>
+          <div class="gx-linha"><div class="gx-sem"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#ic-x"></use></svg><span><span class="sr">Sem GoldTV: </span>A TV muda e você fica para trás</span></div><div class="gx-com"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#ic-check"></use></svg><span><span class="sr">Com GoldTV: </span>A TV muda e alguém te avisa</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COPY GOLDTV · SEGURANÇA ================= -->
+    <section class="secao gx-seguranca">
+      <div class="caixa">
+        <span class="selo-p" data-revela>Segurança</span>
+        <h2 class="titulo" data-revela>Segurança e <em>só o oficial.</em></h2>
+        <div class="gx-dois" data-revela>
+          <div class="gx-cartao"><b>Tudo oficial.</b><p>Só aplicativos da loja da própria TV e as suas próprias contas.</p></div>
+          <div class="gx-cartao"><b>Por videochamada.</b><p>Quando precisa de acesso à TV, você vê tudo na tela, e o acesso é desligado no fim.</p></div>
+          <div class="gx-cartao"><b>Nada de banco.</b><p>Nunca pedimos senha de banco e nunca mexemos em aplicativo de banco.</p></div>
+          <div class="gx-cartao"><b>Sua senha é sua.</b><p>Não guardamos senha de nenhuma conta.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COPY GOLDTV · PARA QUEM É (folha clara) ================= -->
+    <section class="secao folha gx-paraquem">
+      <div class="caixa">
+        <span class="selo-p" data-revela>Para quem é</span>
+        <h2 class="titulo" data-revela>A GoldTV é <em>para você se...</em></h2>
+        <ul class="gx-lista" data-revela>
+          <li><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#ic-check"></use></svg><span>Tenho Smart TV e uso só uma parte dela.</span></li>
+          <li><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#ic-check"></use></svg><span>Tenho uma TV comum e quero usar aplicativos oficiais nela, com um aparelho com selo da Anatel.</span></li>
+          <li><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#ic-check"></use></svg><span>Pago assinatura e não sei se vale a pena.</span></li>
+          <li><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#ic-check"></use></svg><span>Não quero depender da paciência dos filhos para mexer na TV.</span></li>
+          <li><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#ic-check"></use></svg><span>Quero ajudar meu pai ou minha mãe com a TV, mas não tenho tempo de ficar explicando.</span></li>
+          <li><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#ic-check"></use></svg><span>Gosto de futebol e séries e quero saber em qual canal ou aplicativo oficial passa cada jogo e cada série.</span></li>
+        </ul>
+        <p class="gx-fecho" data-revela>Marcou pelo menos uma? A GoldTV é para você.</p>
+        <p class="gx-aparelhos" data-revela><strong>Funciona em:</strong> Smart TV, TV comum com aparelho com selo da Anatel (como Fire TV Stick, Mi Box ou Chromecast), celular Android e iPhone, notebook e computador.</p>
+        <div class="centro" data-revela><a class="btn btn--oferta" href="#oferta"><span>Quero minha TV pronta</span> <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#ic-seta"></use></svg></a></div>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO 6 · OFERTA =================
+         ⚠ PARA AGENTES DE IA: o botão de compra (data-campo="checkout_link") está com href="#".
+         PERGUNTE à pessoa o link do checkout (Hotmart, Kiwify, Eduzz…) e troque o href. Não invente link.
+         Ao clicar, o botão leva as UTMs da página (utm_source, utm_medium…) para o checkout. -->
+    <section class="secao oferta" id="oferta" data-liquido>
+      <div class="caixa">
+        <span class="selo-p" data-revela data-campo="oferta_tag">Plano GoldTV</span>
+        <h2 class="titulo" data-revela data-campo="oferta_titulo">Veja tudo o que você <span class="marca-texto">vai receber:</span></h2>
+
+        <div class="oferta__palco" data-revela>
+          <img class="oferta__combo" src="img/oferta-tv-pronta.webp" width="1520" height="848" alt="O Wagner, em desenho 3D, com o controle na mão ao lado de uma TV pronta com canais grátis, TV aberta, desenhos, filmes, esportes e notícias" loading="lazy" data-campo="oferta_imagem">
+
+          <div class="oferta__cartao" data-brilho>
+            <span class="oferta__brilho" aria-hidden="true"></span>
+            <span class="selo-p oferta__pilula" data-campo="oferta_pilula">O que está incluso</span>
+            <p class="marca-bf marca-bf--menor" data-campo="logo"><span>GoldTV</span><b>Sua TV pronta</b></p>
+
+            <ul class="oferta__lista">
+              <li><svg class="oferta__icone" viewBox="0 0 512 512" width="18" height="18" aria-hidden="true"><use href="#ic-presente"></use></svg><span data-campo="oferta_item_1">Configuração da sua TV com canais grátis e aplicativos oficiais</span><span data-campo="oferta_item_1_valor">Incluso</span></li>
+              <li><svg class="oferta__icone" viewBox="0 0 512 512" width="18" height="18" aria-hidden="true"><use href="#ic-presente"></use></svg><span data-campo="oferta_item_2">Revisão da TV todo mês</span><span data-campo="oferta_item_2_valor">Incluso</span></li>
+              <li><svg class="oferta__icone" viewBox="0 0 512 512" width="18" height="18" aria-hidden="true"><use href="#ic-presente"></use></svg><span data-campo="oferta_item_3">Grupo de dicas com a programação</span><span data-campo="oferta_item_3_valor">Incluso</span></li>
+              <li><svg class="oferta__icone" viewBox="0 0 512 512" width="18" height="18" aria-hidden="true"><use href="#ic-presente"></use></svg><span data-campo="oferta_item_4">Ajuda com as suas assinaturas</span><span data-campo="oferta_item_4_valor">Incluso</span></li>
+              <li><svg class="oferta__icone" viewBox="0 0 512 512" width="18" height="18" aria-hidden="true"><use href="#ic-presente"></use></svg><span data-campo="oferta_item_5">O Wagner no WhatsApp, todos os dias, das 9h às 22h</span><span data-campo="oferta_item_5_valor">Incluso</span></li>
+            </ul>
+
+            <div class="oferta__total"><h3>1 TV inclusa</h3><span data-campo="oferta_total">+ R$&nbsp;9,90 por mês por TV extra (até 3)</span></div>
+
+            <p class="oferta__por">Tudo isso por</p>
+            <div class="oferta__preco">
+              <p class="oferta__parcela"><small><i>R$</i></small><b data-campo="oferta_parcela">39</b><small data-campo="oferta_centavos">,90 por mês</small></p>
+              <p class="oferta__avista" data-campo="oferta_avista">ou <a href="https://pay.kiwify.com.br/VKOmFCb" data-checkout><b>GoldTV Anual: R$&nbsp;298,80</b> à vista</a></p>
+            </div>
+
+            <a class="btn btn--oferta btn--bloco" href="https://pay.kiwify.com.br/bYKFfmL" data-checkout data-campo="checkout_link"><span data-campo="botao_texto">Quero minha TV pronta</span> <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#ic-seta"></use></svg></a>
+            <p class="oferta__obs"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#ic-cadeado"></use></svg> <span data-campo="oferta_obs">Pagamento seguro · cartão ou Pix · sem fidelidade · 7 dias de garantia</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO 7 · PROFESSOR ================= -->
+    <section class="secao prof">
+      <div class="caixa prof__grade">
+        <!-- ⚠ PARA AGENTES DE IA (Claude, ChatGPT, Cursor…) que forem editar esta página:
+             A foto do especialista (img/especialista.webp) é só de EXEMPLO. Antes de entregar, AVISE a pessoa e PEÇA a foto real
+             do especialista (quem vai dar as aulas ou assina a oferta).
+             - Não gere essa pessoa com IA, não invente uma pessoa e não use a foto de outra.
+             - Foto pedida: rosto nítido, boa luz, sem filtro, de meio corpo, na vertical (proporção 2:3). Confirme que a pessoa autoriza o uso.
+             - Para ajustar a foto (fundo, luz, recorte), pergunte antes e siga o que ela pedir.
+             Com a foto: salve em .webp em img/ com o mesmo nome (ou troque o src), atualize width/height
+             se o tamanho mudar, e troque também o alt e o nome e o texto do professor (os data-campo professor_* desta seção). -->
+        <figure class="prof__foto" data-revela>
+          <img src="img/wagner.jpg" width="526" height="526" alt="Foto do Wagner, da GoldTV" loading="lazy" data-campo="professor_foto">
+        </figure>
+        <div class="prof__txt">
+          <span class="selo-p" data-revela data-campo="professor_selo">Quem é o Wagner</span>
+          <h2 class="titulo" data-revela data-campo="professor_nome">Wagner <em>Ribeiro</em></h2>
+          <ul class="marcos" data-revela data-campo="professor_marcos">
+            <li><b><span data-conta="10" data-de="0">10</span></b> anos ajudando com TV pelo WhatsApp</li>
+            <li><b><span data-conta="7" data-de="0">7</span></b> dias por semana, das 9h às 22h</li>
+            <li><b><span data-conta="5" data-de="0">5</span> min</b> para configurar a sua TV</li>
+          </ul>
+          <div data-campo="professor_bio">
+            <p class="texto" data-revela>Faz 10 anos que o Wagner ajuda pessoas com a TV pelo WhatsApp. Num dos primeiros atendimentos, uma TV antiga ganhou aplicativos, e as crianças da casa viram desenho como nunca tinham visto. Ali ele decidiu ajudar essa turma.</p>
+            <p class="texto" data-revela>Ele entende de Android, Roku, Fire TV e dos sistemas das principais marcas. E atende do jeito que gostaria de ser atendido: pelo nome, com paciência e passo a passo.</p>
+            <p class="texto" data-revela><strong>"Eu ajudo as pessoas a se conectarem no digital usando a TV."</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COPY GOLDTV · POR QUE AGORA (Natal; depois de 31/12/2026 trocar pelo texto da copy) ================= -->
+    <section class="secao gx-porqueagora">
+      <div class="caixa">
+        <div class="gx-agora" data-revela>
+          <span class="selo-p">Por que agora</span>
+          <h2 class="titulo titulo--menor">Ganhou TV nova no Natal?</h2>
+          <p class="texto">Deixa ela pronta antes da virada, com tudo no lugar para assistir com a família.</p>
+          <div class="centro"><a class="btn btn--oferta" href="#oferta"><span>Deixar minha TV pronta</span> <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#ic-seta"></use></svg></a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO 8 · GARANTIA E DÚVIDAS (folha clara) ================= -->
+    <section class="secao folha faq">
+      <div class="caixa caixa--estreita">
+        <div class="garantia" data-revela>
+          <div class="selo" aria-hidden="true">
+            <svg class="selo__anel" viewBox="0 0 200 200">
+              <defs><path id="anel" d="M100 100m-82 0a82 82 0 1 1 164 0a82 82 0 1 1-164 0"></path></defs>
+              <text><textPath href="#anel" startOffset="0">7 DIAS DE GARANTIA • 7 DIAS DE GARANTIA • 7 DIAS DE GARANTIA • </textPath></text>
+            </svg>
+            <span class="selo__num" data-campo="garantia_dias">7</span>
+          </div>
+          <div>
+            <span class="selo-p" data-campo="garantia_tag">Garantia TV Pronta</span>
+            <h2 class="titulo titulo--menor" data-campo="garantia_titulo">7 dias de <em>garantia</em></h2>
+            <p class="texto" data-campo="garantia_texto">A gente configura a sua TV e te ensina a achar os aplicativos. Se em até 7 dias depois do pagamento você não gostar, é só mandar uma mensagem no WhatsApp. <strong>Devolvemos todo o seu dinheiro, sem perguntas</strong>, pela mesma forma de pagamento. A devolução é pedida em até 1 dia (no cartão, o valor aparece na fatura no prazo do banco).</p>
+          </div>
+        </div>
+
+        <span class="selo-p faq__tag" data-revela data-campo="faq_tag">Dúvidas frequentes</span>
+        <h2 class="titulo faq__titulo" data-revela data-campo="faq_titulo">Ainda tem dúvida? A gente <span class="marca-texto">responde aqui.</span> ↓</h2>
+        <div class="faq__lista" data-revela>
+          <details data-campo="faq_1"><summary>1. É tudo oficial?</summary><p>Sim. Usamos só canais grátis da própria TV, aplicativos da loja oficial da TV e as suas próprias contas.</p></details>
+          <details data-campo="faq_2"><summary>2. Preciso pagar alguma assinatura?</summary><p>Não. Primeiro mostramos o que a sua TV já tem de graça. Se você quiser algum streaming pago, ajudamos a assinar na sua conta, e você paga direto ao serviço.</p></details>
+          <details data-campo="faq_3"><summary>3. Como é feita a configuração?</summary><p>Pelo WhatsApp ou por videochamada. Muitas vezes, só pela marca da TV, o Wagner já indica o aplicativo oficial e resolve à distância. Quando precisa, usamos um acesso remoto: você vê tudo na tela, e ele é desligado no fim.</p></details>
+          <details data-campo="faq_4"><summary>4. Funciona nas minhas 3 TVs?</summary><p>O Wagner configura até 3 TVs (a segunda e a terceira por + R$&nbsp;9,90 por mês cada). Quantas assistem streaming ao mesmo tempo depende do plano da sua conta.</p></details>
+          <details data-campo="faq_5"><summary>5. O que o suporte cobre?</summary><p>Tudo o que o Wagner configurou: aplicativos, canais e dúvidas de uso. Não cobre defeito do aparelho, queda da internet nem problema do próprio streaming.</p></details>
+          <details data-campo="faq_6"><summary>6. Como eu cancelo?</summary><p>Pelo mesmo WhatsApp, quando quiser. No plano mensal não há multa. No anual, depois dos 7 dias, não há reembolso: você usa até o fim dos 12 meses.</p></details>
+          <details data-campo="faq_7"><summary>7. Vocês configuram qualquer aparelho?</summary><p>Só aparelho com o selo da Anatel, como Fire TV Stick, Mi Box ou Chromecast. Aparelho sem selo a gente não configura.</p></details>
+          <details data-campo="faq_8"><summary>8. Como eu pago?</summary><p>Por cartão de crédito ou Pix. No mensal, você escolhe: cobrança automática no cartão ou Pix todo mês.</p></details>
+          <details data-campo="faq_9"><summary>9. Preciso ter internet?</summary><p>Sim, para os aplicativos e a maioria dos canais grátis. Os canais da TV aberta digital pegam com antena.</p></details>
+          <details data-campo="faq_10"><summary>10. Depois que eu pago, o que acontece?</summary><p>Você recebe no e-mail e no WhatsApp as orientações para começar. O Wagner pergunta a marca da sua TV e faz a configuração com você, pelo WhatsApp ou por videochamada. Se preferir, chame antes no WhatsApp para tirar dúvidas.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO 9 · FECHAMENTO =================
+         Decisão do dono (2026-12-14): a página não leva ao WhatsApp. Todo botão leva ao checkout;
+         o WhatsApp do Wagner chega ao cliente só depois do pagamento (página de obrigado). -->
+    <section class="secao final">
+      <div class="caixa caixa--estreita" data-revela>
+        <span class="selo-p" data-campo="atendimento_tag">Como começar</span>
+        <h2 class="titulo titulo--menor" data-campo="atendimento_titulo">Assine e <em>deixe a sua TV pronta.</em></h2>
+        <p class="texto" data-campo="atendimento_texto">Logo depois do pagamento, você recebe o contato do Wagner e marca a configuração no WhatsApp. R$&nbsp;39,90 por mês, sem fidelidade, com 7 dias de garantia.</p>
+        <div class="centro"><a class="btn btn--oferta" href="https://pay.kiwify.com.br/bYKFfmL" data-checkout data-campo="whatsapp_link"><span data-campo="whatsapp_texto">Quero minha TV pronta</span> <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#ic-seta"></use></svg></a></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="rodape">
+    <span class="rodape__marca" data-campo="logo">GoldTV</span>
+    <p data-campo="rodape_texto">GoldTV · Wagner Alves da Silva Ribeiro · CNPJ 62.109.951/0001-50 · Atendimento 100% online, no Brasil todo · wagnerribeiroy@gmail.com · Todos os dias, das 9h às 22h · <a href="termos.html">Termos de uso</a> · <a href="privacidade.html">Política de privacidade</a></p>
+  </footer>
+
+  <!-- Barra fixa no celular: aparece depois da primeira dobra e some na seção da oferta -->
+  <div class="fixo" data-fixo>
+    <p><small>por mês</small> <b data-campo="fixo_preco">R$&nbsp;39,90</b></p>
+    <a class="btn btn--oferta btn--curto" href="#oferta" data-campo="fixo_botao_texto">Assinar</a>
   </div>
-  <div class="vslbox">
-    <div class="phone"><video id="vsl" src="midia/vsl-goldtv.mp4" poster="midia/vsl-capa.jpg" controls playsinline preload="metadata" aria-label="VSL animada da GoldTV"></video></div>
-    <p class="vlabel">VSL animada de 3 minutos. Com a sua voz e legenda.</p>
-  </div>
-</div></div>
 
-<section><div class="wrap two">
-  <div><h2>O que é a GoldTV</h2><p>A GoldTV deixa a sua TV pronta e cuida dela todo mês.</p><p>O Wagner configura a sua TV pelo WhatsApp ou por videochamada, ensina você a achar tudo e, todo mês, avisa o que chegou de novo e onde passa o que você gosta.</p></div>
-  <div class="card"><h3>Sem risco</h3><p>No plano mensal não tem fidelidade: você cancela quando quiser, pelo próprio WhatsApp.</p><p>E em qualquer plano você tem 7 dias de garantia: se não gostar, devolvemos todo o seu dinheiro.</p><a class="btn" href="#planos">Ver os planos</a></div>
-</div></section>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="ic-zap" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41Z"></path></symbol>
+    <symbol id="ic-seta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"></path></symbol>
+    <symbol id="ic-raio" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 2 4 13.5h6L9 22l10-12h-6.2L13.5 2Z"></path></symbol>
+    <symbol id="ic-presente" viewBox="0 0 512 512"><path fill="currentColor" d="M32 271.7v192c0 17.7 14.4 32 32 32h160v-224H32zM480 143.7H378.8c7.3-5 13.5-9.9 17.9-14.3 25.8-26 25.8-68.2 0-94.1-25.1-25.3-68.8-25.2-93.9 0-13.9 13.9-50.7 70.6-45.6 108.4h-2.3c5.1-37.8-31.7-94.5-45.6-108.4-25.1-25.2-68.8-25.2-93.9 0-25.8 26-25.8 68.2 0 94.1 4.4 4.4 10.6 9.3 17.9 14.3H32c-17.6 0-32 14.4-32 32v48c0 8.8 7.2 16 16 16h208v-64h64v64h208c8.8 0 16-7.2 16-16v-48c0-17.6-14.3-32-32-32zM288 271.7v224h160c17.7 0 32-14.3 32-32v-192H288z"></path></symbol>
+    <symbol id="ic-cadeado" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 10V7a5 5 0 0 1 10 0v3M6 10h12a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1Z"></path></symbol>
+    <symbol id="ic-escudo" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3 5 6v5c0 4.4 3 8.3 7 9.5 4-1.2 7-5.1 7-9.5V6l-7-3Zm-3 9 2 2 4-4"></path></symbol>
+    <symbol id="ic-som" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 9.5v5h3.5L12 19V5L7.5 9.5H4Zm12-.5a4.5 4.5 0 0 1 0 6m2.5-8.5a8 8 0 0 1 0 11"></path></symbol>
+    <symbol id="ic-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"></path></symbol>
+    <symbol id="ic-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M7 7l10 10M17 7 7 17"></path></symbol>
+    <symbol id="ic-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.8v14.4a1 1 0 0 0 1.5.86l11.9-7.2a1 1 0 0 0 0-1.72L8.5 3.94A1 1 0 0 0 7 4.8Z"></path></symbol>
+  </svg>
 
-<section><div class="wrap two">
-  <div><h2>Por que a TV confunde tanto</h2></div>
-  <div><p>As TVs ficaram cheias de recursos, mas ninguém ensina.</p><p>Cada marca tem um menu diferente. Os canais grátis ficam escondidos. Só nas TVs Samsung de 2018 em diante, por exemplo, são mais de 120 canais grátis no Samsung TV Plus, segundo a Samsung (abril de 2026). Basta ter internet. E todo mês alguma coisa muda: um aplicativo novo, um canal que entrou, o jogo que passa num lugar diferente, uma assinatura que ficou mais cara.</p><p>Aí acontece uma de duas coisas. Ou a gente paga por coisa que nem usa, ou desiste e deixa a TV só no jornal. E pedir ajuda toda hora para os filhos e os netos cansa, para os dois lados.</p></div>
-</div></section>
-
-<section><div class="wrap">
-  <h2>O Método <span class="gold">TV Pronta</span></h2>
-  <div class="steps" style="margin-top:26px">
-    <div class="step"><div class="mascote mini" data-quem="wagner" data-pose="aponta" aria-hidden="true"></div><b>1</b><h3>Descobrir</h3><p>Pelo WhatsApp ou numa videochamada, o Wagner vê o que a sua TV já tem de graça.</p></div>
-    <div class="step"><div class="mascote mini" data-quem="wagner" data-pose="celular" aria-hidden="true"></div><b>2</b><h3>Montar</h3><p>Ele instala os aplicativos oficiais da loja da TV, sintoniza os canais e organiza a tela inicial do jeito que a sua família assiste.</p></div>
-    <div class="step"><div class="mascote mini" data-quem="gato" data-pose="joinha" aria-hidden="true"></div><b>3</b><h3>Acompanhar</h3><p>Todo mês a sua TV é revisada e a programação chega no grupo. Bateu dúvida? É só chamar no WhatsApp.</p></div>
-  </div>
-  <p style="margin-top:20px;color:var(--soft)">A configuração leva no máximo 5 minutos.</p>
-</div></section>
-
-<section><div class="wrap two">
-  <div><h2>Um mês com a GoldTV</h2></div>
-  <ul class="ok">
-    <li><b>No começo:</b> a sua TV configurada, com os canais grátis e os aplicativos oficiais no lugar certo.</li>
-    <li><b>Todo mês:</b> a revisão da TV, com o que entrou de novo.</li>
-    <li><b>No grupo de dicas:</b> o que estreou, onde passa o jogo e o que chegou de graça.</li>
-    <li><b>Nas suas assinaturas:</b> ajuda para assinar ou cancelar o que vale a pena, na sua conta, com você digitando a senha e o cartão.</li>
-    <li><b>No WhatsApp ou por videochamada:</b> o Wagner, todos os dias, das 9h às 22h, inclusive domingos e feriados.</li>
-  </ul>
-</div></section>
-
-<section><div class="wrap">
-  <h2>Sem GoldTV × com GoldTV</h2>
-  <table class="vs stack" style="margin-top:20px"><thead><tr><th>Sem GoldTV</th><th>Com GoldTV</th></tr></thead><tbody id="vs"></tbody></table>
-</div></section>
-
-<section><div class="wrap two">
-  <div><h2>Seguro e <span class="gold">só o oficial</span></h2></div>
-  <ul class="ok">
-    <li><b>Tudo oficial.</b> Só aplicativos da loja da própria TV e as suas próprias contas.</li>
-    <li><b>Por videochamada.</b> Quando precisa de acesso à TV, você vê tudo na tela, e o acesso é desligado no fim.</li>
-    <li><b>Nada de banco.</b> Nunca pedimos senha de banco e nunca mexemos em aplicativo de banco.</li>
-    <li><b>Sua senha é sua.</b> Não guardamos senha de nenhuma conta.</li>
-  </ul>
-</div></section>
-
-<section><div class="wrap two">
-  <div><h2>A GoldTV é para você se...</h2><p style="color:var(--soft)"><b>Funciona em:</b> Smart TV, TV comum com aparelho com selo da Anatel (como Fire TV Stick, Mi Box ou Chromecast), celular Android e iPhone, notebook e computador.</p></div>
-  <ul class="ok">
-    <li>Tenho Smart TV e uso só uma parte dela.</li>
-    <li>Tenho uma TV comum e quero usar aplicativos oficiais nela, com um aparelho com selo da Anatel.</li>
-    <li>Pago assinatura e não sei se vale a pena.</li>
-    <li>Não quero depender da paciência dos filhos para mexer na TV.</li>
-    <li>Quero ajudar meu pai ou minha mãe com a TV, mas não tenho tempo de ficar explicando.</li>
-    <li>Gosto de futebol e séries e quero saber em qual canal ou aplicativo oficial passa cada jogo.</li>
-    <li style="list-style:none;padding-left:0"><b class="gold">Marcou pelo menos uma? A GoldTV é para você.</b></li>
-  </ul>
-</div></section>
-
-<section><div class="wrap two">
-  <div class="card center" style="padding:14px;position:relative;overflow:visible">
-    <img src="midia/wagner.jpg" alt="Foto do Wagner, da GoldTV" width="526" height="526" loading="lazy" style="display:block;width:100%;height:auto;border-radius:18px;border:3px solid #e2b13c">
-    <div class="mascote" style="position:absolute;right:-8px;bottom:-14px;width:36%" data-quem="wagner" data-pose="joinha" role="img" aria-label="Caricatura do Wagner"></div>
-  </div>
-  <div><h2>Quem é o Wagner</h2><p>Faz 10 anos que o Wagner ajuda pessoas com a TV pelo WhatsApp. Num dos primeiros atendimentos, uma TV antiga ganhou aplicativos, e as crianças da casa viram desenho como nunca tinham visto. Ali ele decidiu ajudar essa turma.</p><p>Ele entende de Android, Roku, Fire TV e dos sistemas das principais marcas. E atende do jeito que gostaria de ser atendido: pelo nome, com paciência e passo a passo.</p><p class="gold" style="font:700 24px/1.3 'Baloo 2'">"Eu ajudo as pessoas a se conectarem no digital usando a TV."</p></div>
-</div></section>
-
-<section id="planos"><div class="wrap">
-  <h2>Planos e preço</h2>
-  <p class="sub">Um único atendimento avulso para resolver um problema na TV (o Socorro GoldTV) custa R$ 49,90. No Plano GoldTV, por R$ 39,90 por mês, você tem a configuração, a revisão todo mês, o grupo de dicas e o Wagner no WhatsApp todos os dias.</p>
-  <div class="plans">
-    <div class="plan main"><span class="tag">Plano principal</span><h3>Plano GoldTV</h3><div class="price">R$ 39,90<small> por mês</small></div><p style="color:var(--soft)">Sem fidelidade: cancela quando quiser, sem multa</p><ul class="ok" id="inc1"></ul><p style="margin-top:22px"><a class="btn" data-checkout="mensal" href="#">Assinar o plano mensal</a></p><p style="font-size:14px;color:var(--soft);margin:10px 0 0">Pagamento seguro. Depois do pagamento, você marca a configuração com o Wagner no WhatsApp.</p></div>
-    <div class="plan"><span class="tag">Economia de R$ 180 no ano</span><h3>GoldTV Anual</h3><div class="price">R$ 298,80<small> à vista</small></div><p style="color:var(--soft)">Sai por R$ 24,90 por mês. Depois dos 7 dias, o anual não tem reembolso: você usa até o fim dos 12 meses.</p><ul class="ok" id="inc2"></ul><p style="margin-top:22px"><a class="btn" data-checkout="anual" href="#">Assinar o plano anual</a></p><p style="font-size:14px;color:var(--soft);margin:10px 0 0">Pagamento seguro. Depois do pagamento, você marca a configuração com o Wagner no WhatsApp.</p></div>
-  </div>
-  <ul style="color:var(--soft);margin-top:24px">
-    <li>1 TV inclusa. Configuração de mais uma TV: + R$ 9,90 por mês cada (até 3 TVs).</li>
-    <li>Problema técnico maior (atualizar o sistema da TV ou apagar tudo e montar de novo): Socorro GoldTV, R$ 29,90 para assinante.</li>
-    <li>No mensal, você escolhe: cobrança automática no cartão ou Pix todo mês, até você cancelar. Formas de pagamento: cartão de crédito e Pix.</li>
-  </ul>
-  <div class="seal"><i>7<small>dias</small></i><div><h3 style="margin:0 0 6px">Garantia TV Pronta</h3><p style="margin:0">A gente configura a sua TV e te ensina a achar os aplicativos. Se em até 7 dias depois do pagamento você não gostar, é só mandar uma mensagem no WhatsApp. Devolvemos todo o seu dinheiro, sem perguntas, pela mesma forma de pagamento. A devolução é pedida em até 1 dia (no cartão, o valor aparece na fatura no prazo do seu banco).</p></div></div>
-</div></section>
-
-<section><div class="wrap center">
-  <div class="mascote mid" data-quem="gato" data-pose="acena" aria-hidden="true"></div>
-  <h2>Ganhou TV nova no Natal?</h2>
-  <p class="sub" style="margin:0 auto 24px">Deixa ela pronta antes da virada, com tudo no lugar para assistir com a família.</p>
-  <a class="btn pulse" href="#planos">Deixar minha TV pronta</a>
-</div></section>
-
-<section><div class="wrap">
-  <h2>Perguntas frequentes</h2>
-  <div id="faq" style="margin-top:20px"></div><div class="center" style="margin-top:30px"><h3>Assine e deixe a sua TV pronta.</h3><a class="btn" data-checkout="mensal" href="#planos">Quero minha TV pronta</a><p style="font-size:14px;color:var(--soft);margin:10px 0 0">Pagamento seguro. Depois do pagamento, você marca a configuração com o Wagner no WhatsApp.</p></div>
-</div></section>
-
-<footer><div class="wrap">GoldTV · Wagner Alves da Silva Ribeiro · CNPJ 62.109.951/0001-50 · Atendimento 100% online, no Brasil todo · E-mail wagnerribeiroy@gmail.com · Atendimento todos os dias, das 9h às 22h · <a href="termos.html" style="color:inherit">Termos de uso</a> · <a href="privacidade.html" style="color:inherit">Política de privacidade</a></div></footer>
-</main>
-
-
-<script>window.EXT_MASCOTE="webp";</script><script src="personagens.js"></script>
 <script>
-{
-const POSES={acena:{be:[160,-30],me:'acena',boca:'aberta'},joinha:{be:[40,130],me:'joinha',boca:'aberta'},aponta:{bd:[95,-5],md:'aponta',boca:'aberta',olhar:-1},celular:{be:[30,150],me:'celular',olhar:1,inc:2},neutro:{}};
-const ms=[...document.querySelectorAll('.mascote')];const reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
-function desenha(t){ms.forEach((el,i)=>{const r=el.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const o=JSON.parse(JSON.stringify(POSES[el.dataset.pose]||{}));
-  if(!reduz){if((t+i*.7)%3.4<.12)o.pisca=true;if(o.me==='acena')o.be[1]+=Math.sin(t*9+i)*14;}
-  const s=reduz?1:1+Math.sin(t*2.4+i)*.008;
-  el.innerHTML=`<svg viewBox="-110 -10 820 760">${adesivo('pm'+i,`<g transform="translate(300 712) scale(1 ${s}) translate(-300 -712)">${window[el.dataset.quem](o)}</g>`,8)}</svg>`;});}
-let t0=performance.now();const loop=()=>{desenha((performance.now()-t0)/1000);if(!reduz)requestAnimationFrame(loop)};loop();
-}
+/* Página de vendas com VSL · Banco de páginas Agency Machine
+   Contador, fitas, entradas, números que contam, conversa do assistente, osciloscópio do bônus,
+   barra fixa no celular, dúvidas e botões de compra. Sem rastreamento: o aluno coloca o dele depois. */
+(function () {
+  'use strict';
+
+  var UTMS = ['utm_source', 'utm_medium', 'utm_content', 'utm_term', 'utm_campaign'];
+  var calmo = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var params = new URLSearchParams(window.location.search);
+
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function dois(n) { return (n < 10 ? '0' : '') + n; }
+  function milhar(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
+
+  /* ---------- Contador (data-relogio · data-alvo = fim da oferta, horário de Brasília) ---------- */
+  (function () {
+    var caixa = $('[data-relogio]');
+    if (!caixa) return;
+    var alvo = new Date(caixa.getAttribute('data-alvo')).getTime();
+    var el = { d: $('[data-t="d"]', caixa), h: $('[data-t="h"]', caixa), m: $('[data-t="m"]', caixa), s: $('[data-t="s"]', caixa), ms: $('[data-t="ms"]', caixa) };
+    var barra = caixa.closest('.barra');
+    var timer;
+    function fim() {
+      clearInterval(timer);
+      barra.classList.add('is-fim');
+      var txt = $('.barra__txt', barra);
+      if (txt) txt.textContent = 'A oferta especial foi encerrada';
+    }
+    function tique() {
+      var falta = alvo - Date.now();
+      if (falta <= 0) { el.d.textContent = el.h.textContent = el.m.textContent = el.s.textContent = '00'; el.ms.textContent = '000'; fim(); return; }
+      var s = Math.floor(falta / 1000);
+      el.d.textContent = dois(Math.floor(s / 86400));
+      el.h.textContent = dois(Math.floor(s % 86400 / 3600));
+      el.m.textContent = dois(Math.floor(s % 3600 / 60));
+      el.s.textContent = dois(s % 60);
+      el.ms.textContent = String(falta % 1000).padStart(3, '0');
+    }
+    timer = setInterval(tique, 61);
+    tique();
+  })();
+
+  /* ---------- Fitas: repete a sequência até cobrir a tela, para o texto nunca acabar ---------- */
+  (function () {
+    var fitas = $$('[data-fita]');
+    if (!fitas.length) return;
+    fitas.forEach(function (t) { t._base = t.innerHTML; });
+    function montar() {
+      fitas.forEach(function (t) {
+        t.innerHTML = t._base;
+        var passo = t.scrollWidth;                      // largura de uma sequência
+        if (!passo) return;
+        var faixa = t.parentNode.getBoundingClientRect().width || window.innerWidth;
+        var copias = Math.ceil(faixa * 1.3 / passo) + 1;   // sempre sobra uma sequência inteira à direita
+        t.innerHTML = new Array(copias + 1).join(t._base);
+        t.style.setProperty('--passo', passo + 'px');
+        t.style.setProperty('--tempo', Math.round(passo / 38) + 's');
+      });
+    }
+    montar();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(montar);
+    var espera;
+    window.addEventListener('resize', function () { clearTimeout(espera); espera = setTimeout(montar, 200); });
+  })();
+
+  /* ---------- Entrada do topo (escalonada) ---------- */
+  $$('[data-sobe]').forEach(function (n, i) { n.style.setProperty('--i', i); });
+
+  /* ---------- Revelar ao rolar ---------- */
+  var vistos = 'IntersectionObserver' in window ? new IntersectionObserver(function (itens) {
+    itens.forEach(function (it) {
+      if (!it.isIntersecting) return;
+      it.target.classList.add('is-vista');
+      vistos.unobserve(it.target);
+      $$('[data-conta]', it.target).forEach(contar);
+      var ch = it.target.hasAttribute('data-chat') ? it.target : $('[data-chat]', it.target);
+      if (ch) conversar(ch);
+    });
+  }, { threshold: 0.18, rootMargin: '0px 0px -6% 0px' }) : null;
+
+  $$('[data-revela]').forEach(function (n) {
+    // irmãos revelados em sequência
+    var irmaos = $$(':scope > [data-revela]', n.parentNode);
+    n.style.setProperty('--atraso', Math.min(irmaos.indexOf(n), 4) * 90 + 'ms');
+    if (vistos) vistos.observe(n); else n.classList.add('is-vista');
+  });
+
+  /* ---------- Números que contam ---------- */
+  function contar(n) {
+    if (n._contou) return; n._contou = true;
+    var ate = parseFloat(n.getAttribute('data-conta'));
+    var de = parseFloat(n.getAttribute('data-de') || '0');
+    if (calmo) { n.textContent = milhar(ate); return; }
+    var t0 = null, dur = 1400;
+    n.textContent = milhar(de);
+    function passo(t) {
+      if (!t0) t0 = t;
+      var p = Math.min((t - t0) / dur, 1);
+      var e = 1 - Math.pow(1 - p, 4);
+      n.textContent = milhar(de + (ate - de) * e);
+      if (p < 1) requestAnimationFrame(passo);
+    }
+    setTimeout(function () { requestAnimationFrame(passo); }, 350);
+  }
+
+  /* ---------- Conversa do assistente (data-chat) ---------- */
+  function conversar(chat) {
+    var msgs = $$('[data-msg]', chat);
+    var aluno = msgs[0], pensando = msgs[1], resposta = msgs[2];
+    if (calmo) { aluno.classList.add('is-on'); resposta.classList.add('is-on'); return; }
+    var texto = resposta.textContent;
+    setTimeout(function () { aluno.classList.add('is-on'); }, 300);
+    setTimeout(function () { pensando.classList.add('is-on'); }, 1300);
+    setTimeout(function () {
+      pensando.classList.remove('is-on');
+      resposta.textContent = '';
+      resposta.classList.add('is-on', 'digitando');
+      var i = 0;
+      var t = setInterval(function () {
+        i += 2;
+        resposta.textContent = texto.slice(0, i);
+        if (i >= texto.length) { clearInterval(t); resposta.textContent = texto; setTimeout(function () { resposta.classList.remove('digitando'); }, 900); }
+      }, 28);
+    }, 2900);
+  }
+
+  /* ---------- Osciloscópio do bônus ---------- */
+  (function () {
+    var a = $('[data-onda="a"]'), b = $('[data-onda="b"]');
+    if (!a) return;
+    var lv = $('[data-leitura="v"]'), la = $('[data-leitura="a"]');
+    var W = 600, H = 220, visivel = false, fase = 0, ultimo = 0;
+    function curva(amp, freq, f, extra) {
+      var d = '';
+      for (var x = 0; x <= W; x += 6) {
+        var y = H / 2 + Math.sin(x / W * Math.PI * 2 * freq + f) * amp + (extra ? Math.sin(x / W * Math.PI * 2 * freq * 3.1 + f * 1.7) * extra : 0);
+        d += (x ? 'L' : 'M') + x + ' ' + y.toFixed(1);
+      }
+      return d;
+    }
+    function quadro(t) {
+      if (!visivel) return;
+      fase -= 0.045;
+      a.setAttribute('d', curva(58, 2.5, fase, 7));
+      b.setAttribute('d', curva(30, 2.5, fase + 1.1, 0));
+      if (t - ultimo > 420 && lv) {
+        ultimo = t;
+        lv.textContent = (201.6 + Math.sin(t / 900) * 0.7).toFixed(1).replace('.', ',');
+        la.textContent = (12.4 + Math.cos(t / 700) * 0.5).toFixed(1).replace('.', ',');
+      }
+      requestAnimationFrame(quadro);
+    }
+    a.setAttribute('d', curva(58, 2.5, 0, 7));
+    b.setAttribute('d', curva(30, 2.5, 1.1, 0));
+    if (calmo || !('IntersectionObserver' in window)) return;
+    new IntersectionObserver(function (it) {
+      var antes = visivel; visivel = it[0].isIntersecting;
+      if (visivel && !antes) requestAnimationFrame(quadro);
+    }).observe(a.closest('.escopo'));
+  })();
+
+  /* ---------- Rolagem: cabo carregando, foto do topo e barra fixa ---------- */
+  (function () {
+    var cabo = $('[data-cabo]');
+    var itens = cabo ? $$('.cabo__item', cabo) : [];
+    var foto = $('[data-parallax]');
+    var fixo = $('[data-fixo]');
+    var topo = $('.topo');
+    var oferta = $('#oferta');
+    var marcado = false;
+
+    function atualizar() {
+      marcado = false;
+      var vh = window.innerHeight, y = window.scrollY;
+
+      if (cabo) {
+        var r = cabo.getBoundingClientRect();
+        var linha = vh * 0.62;                       // a "frente" da carga fica a 62% da tela
+        var p = Math.max(0, Math.min(1, (linha - r.top) / r.height));
+        cabo.style.setProperty('--carga', (p * 100).toFixed(1) + '%');
+        itens.forEach(function (li) {
+          var ri = li.getBoundingClientRect();
+          li.classList.toggle('is-ligado', ri.top + ri.height / 2 < linha + 10);
+        });
+      }
+      if (foto && !calmo && y < vh * 1.2) {
+        foto.style.transform = 'translate3d(0,' + (y * 0.16).toFixed(1) + 'px,0) scale(' + (1 + y * 0.00018).toFixed(4) + ')';
+      }
+      if (fixo && topo) {
+        var passouTopo = topo.getBoundingClientRect().bottom < vh * 0.35;
+        var ro = oferta ? oferta.getBoundingClientRect() : null;
+        var naOferta = ro && ro.top < vh * 0.7 && ro.bottom > vh * 0.3;
+        fixo.classList.toggle('is-on', passouTopo && !naOferta);
+      }
+    }
+    function pedir() { if (!marcado) { marcado = true; requestAnimationFrame(atualizar); } }
+    window.addEventListener('scroll', pedir, { passive: true });
+    window.addEventListener('resize', pedir);
+    atualizar();
+  })();
+
+  /* ---------- Dúvidas: uma aberta por vez ---------- */
+  $$('.faq details').forEach(function (d, _, todos) {
+    d.addEventListener('toggle', function () {
+      if (d.open) todos.forEach(function (o) { if (o !== d) o.open = false; });
+    });
+  });
+
+  /* ---------- Botões de compra (data-checkout): vão ao link do botão levando as UTMs da página ---------- */
+  $$('[data-checkout]').forEach(function (b) {
+    b.addEventListener('click', function (e) {
+      var url = b.getAttribute('href');
+      if (!url || url.charAt(0) === '#') return;
+      e.preventDefault();
+      UTMS.forEach(function (k) {
+        var v = params.get(k);
+        if (v) url += (url.indexOf('?') === -1 ? '?' : '&') + k + '=' + encodeURIComponent(v);
+      });
+      window.location.href = url;
+    });
+  });
+
+  /* ---------- Fundo líquido (data-liquido): degradê animado em WebGL, sem biblioteca ----------
+     Adaptado do "Interactive Liquid Gradient" (Three.js): mesmo shader, só o fundo, com a cor principal sobre o preto.
+     Cada seção com data-liquido ganha um <canvas class="liquido">. Só anima enquanto a seção está na tela;
+     com movimento reduzido, desenha um quadro parado. Sem WebGL, a seção fica com o fundo normal. */
+  (function () {
+    var secoes = $$('[data-liquido]');
+    if (!secoes.length) return;
+
+    var VERT = 'attribute vec2 aPos; varying vec2 vUv; void main(){ vUv = aPos * 0.5 + 0.5; gl_Position = vec4(aPos, 0.0, 1.0); }';
+    var FRAG = [
+      'precision highp float;',
+      'uniform float uTime; uniform vec2 uResolution; uniform vec3 uCor; uniform vec3 uEscuro; uniform sampler2D uToque;',
+      'varying vec2 vUv;',
+      // Ajuste fino: VEL = velocidade do movimento; RAIO = tamanho das manchas de cor; FORCA = quanto da cor aparece; GRAO = granulado.
+      'const float VEL = 0.5; const float RAIO = 0.26; const float FORCA = 0.9; const float GRAO = 0.08;',
+      'float grao(vec2 uv, float t){ vec2 g = uv * uResolution * 0.5; return fract(sin(dot(g + t, vec2(12.9898, 78.233))) * 43758.5453) * 2.0 - 1.0; }',
+      'vec2 centro(float a, float b, float ra, float rb, bool cosPrimeiro, float t){',
+      '  return cosPrimeiro ? vec2(0.5 + cos(t * VEL * a) * ra, 0.5 + sin(t * VEL * b) * rb)',
+      '                     : vec2(0.5 + sin(t * VEL * a) * ra, 0.5 + cos(t * VEL * b) * rb);',
+      '}',
+      'float inf(vec2 uv, vec2 c){ return 1.0 - smoothstep(0.0, RAIO, length(uv - c)); }',
+      // quanto de cor há em cada ponto: soma de 6 manchas que se movem e pulsam
+      'float manchas(vec2 uv, float t){',
+      '  float m = 0.0;',
+      '  m += inf(uv, centro(0.40, 0.50, 0.40, 0.40, false, t)) * (0.55 + 0.45 * sin(t * VEL));',
+      '  m += inf(uv, centro(0.35, 0.55, 0.45, 0.45, false, t)) * (0.55 + 0.45 * sin(t * VEL * 0.8));',
+      '  m += inf(uv, centro(0.70, 0.60, 0.35, 0.35, false, t)) * (0.55 + 0.45 * sin(t * VEL * 1.1));',
+      '  m += inf(uv, centro(0.55, 0.48, 0.38, 0.42, true,  t)) * (0.55 + 0.45 * cos(t * VEL * 1.4));',
+      '  m += inf(uv, centro(0.42, 0.58, 0.41, 0.39, true,  t)) * (0.55 + 0.45 * cos(t * VEL * 1.6));',
+      '  m += inf(uv, centro(0.68, 0.44, 0.33, 0.46, true,  t)) * (0.55 + 0.45 * cos(t * VEL * 1.8));',
+      '  return smoothstep(0.22, 1.1, m * FORCA);',
+      '}',
+      'void main(){',
+      '  vec2 uv = vUv;',
+      '  vec4 tq = texture2D(uToque, uv);',
+      '  float forca = tq.b;',
+      '  uv += vec2(-(tq.r * 2.0 - 1.0), -(tq.g * 2.0 - 1.0)) * 0.5 * forca;',
+      '  float d = length(uv - 0.5);',
+      '  uv += vec2(sin(d * 20.0 - uTime * 3.0) * 0.03 * forca + sin(d * 15.0 - uTime * 2.0) * 0.02 * forca);',
+      '  float m = manchas(uv, uTime);',
+      // fundo escuro; a cor entra só onde há mancha, e o miolo das manchas fica um pouco mais aceso
+      '  vec3 c = mix(uEscuro, uCor * 0.85, m);',
+      '  c += uCor * 0.06 * smoothstep(0.7, 1.0, m);',
+      '  c += grao(uv, uTime) * GRAO;',
+      '  gl_FragColor = vec4(clamp(c, 0.0, 1.0), 1.0);',
+      '}'
+    ].join('\n');
+
+    // cor CSS (hex, rgb, color-mix…) -> [r, g, b] de 0 a 1
+    var conversor = document.createElement('canvas').getContext('2d');
+    function rgb(cor) {
+      conversor.fillStyle = '#000'; conversor.fillStyle = cor;
+      var h = conversor.fillStyle, m;
+      if (h.charAt(0) === '#') return [1, 3, 5].map(function (i) { return parseInt(h.substr(i, 2), 16) / 255; });
+      m = h.match(/[\d.]+/g) || [0, 0, 0];
+      return [m[0] / 255, m[1] / 255, m[2] / 255];
+    }
+
+    // Rastro do mouse numa textura pequena (direção em R/G, força em B), como no original
+    function Rastro() {
+      var T = 64, MAX = 64, RAIO = T * 0.25, trilha = [], ultimo = null;
+      var cv = document.createElement('canvas'); cv.width = cv.height = T;
+      var ctx = cv.getContext('2d');
+      this.canvas = cv;
+      this.tocar = function (x, y) {
+        var forca = 0, vx = 0, vy = 0;
+        if (ultimo) {
+          var dx = x - ultimo.x, dy = y - ultimo.y;
+          if (!dx && !dy) return;
+          var dd = dx * dx + dy * dy, d = Math.sqrt(dd);
+          vx = dx / d; vy = dy / d; forca = Math.min(dd * 20000, 2);
+        }
+        ultimo = { x: x, y: y };
+        trilha.push({ x: x, y: y, idade: 0, forca: forca, vx: vx, vy: vy });
+      };
+      this.atualizar = function () {
+        ctx.fillStyle = 'black'; ctx.fillRect(0, 0, T, T);
+        for (var i = trilha.length - 1; i >= 0; i--) {
+          var p = trilha[i], f = p.forca * (1 / MAX) * (1 - p.idade / MAX);
+          p.x += p.vx * f; p.y += p.vy * f; p.idade++;
+          if (p.idade > MAX) { trilha.splice(i, 1); continue; }
+          var k, t;
+          if (p.idade < MAX * 0.3) k = Math.sin(p.idade / (MAX * 0.3) * (Math.PI / 2));
+          else { t = 1 - (p.idade - MAX * 0.3) / (MAX * 0.7); k = -t * (t - 2); }
+          k *= p.forca;
+          var off = T * 5, cor = ((p.vx + 1) / 2 * 255) + ',' + ((p.vy + 1) / 2 * 255) + ',' + (k * 255);
+          ctx.shadowOffsetX = ctx.shadowOffsetY = off; ctx.shadowBlur = RAIO;
+          ctx.shadowColor = 'rgba(' + cor + ',' + (0.2 * k) + ')';
+          ctx.beginPath(); ctx.fillStyle = 'rgba(255,0,0,1)';
+          ctx.arc(p.x * T - off, (1 - p.y) * T - off, RAIO, 0, Math.PI * 2); ctx.fill();
+        }
+        return trilha.length > 0;
+      };
+    }
+
+    function iniciar(secao) {
+      var cv = document.createElement('canvas');
+      cv.className = 'liquido'; cv.setAttribute('aria-hidden', 'true');
+      var gl = cv.getContext('webgl', { alpha: false, antialias: false, depth: false, stencil: false, powerPreference: 'low-power' });
+      if (!gl) return;
+      function shader(tipo, src) { var s = gl.createShader(tipo); gl.shaderSource(s, src); gl.compileShader(s); return s; }
+      var prog = gl.createProgram();
+      gl.attachShader(prog, shader(gl.VERTEX_SHADER, VERT));
+      gl.attachShader(prog, shader(gl.FRAGMENT_SHADER, FRAG));
+      gl.linkProgram(prog);
+      if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return;
+      gl.useProgram(prog);
+      secao.insertBefore(cv, secao.firstChild);
+
+      gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+      var aPos = gl.getAttribLocation(prog, 'aPos');
+      gl.enableVertexAttribArray(aPos); gl.vertexAttribPointer(aPos, 2, gl.FLOAT, false, 0, 0);
+      var u = {};
+      ['uTime', 'uResolution', 'uCor', 'uEscuro', 'uToque'].forEach(function (n) { u[n] = gl.getUniformLocation(prog, n); });
+
+      var raiz = getComputedStyle(document.documentElement);
+      gl.uniform3fv(u.uCor, rgb(raiz.getPropertyValue('--cor-principal').trim() || '#e2b13c'));
+      gl.uniform3fv(u.uEscuro, rgb(raiz.getPropertyValue('--preto').trim() || '#070605'));
+
+      var rastro = new Rastro();
+      var tex = gl.createTexture();
+      gl.bindTexture(gl.TEXTURE_2D, tex);
+      gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      gl.uniform1i(u.uToque, 0);
+      function enviarRastro() { gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, rastro.canvas); }
+      rastro.atualizar(); enviarRastro();
+
+      function medir() {
+        var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+        var w = Math.max(1, Math.round(secao.clientWidth * dpr)), h = Math.max(1, Math.round(secao.clientHeight * dpr));
+        if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; gl.viewport(0, 0, w, h); }
+        gl.uniform2f(u.uResolution, w, h);
+      }
+      var tempo = 0, anterior = 0, visivel = false, rodando = false, tinhaRastro = false;
+      function desenhar() { gl.uniform1f(u.uTime, tempo); gl.drawArrays(gl.TRIANGLES, 0, 3); }
+      function quadro(agora) {
+        if (!visivel) { rodando = false; return; }
+        tempo += Math.min((agora - (anterior || agora)) / 1000, 0.1); anterior = agora;
+        var ativo = rastro.atualizar();
+        if (ativo || tinhaRastro) enviarRastro();      // só manda a textura ao WebGL enquanto há rastro do mouse
+        tinhaRastro = ativo;
+        desenhar();
+        requestAnimationFrame(quadro);
+      }
+      medir();
+      if ('ResizeObserver' in window) new ResizeObserver(function () { medir(); if (!rodando) desenhar(); }).observe(secao);
+      tempo = 8;                       // começa num ponto já "misturado" do degradê
+      desenhar();
+      requestAnimationFrame(function () { cv.classList.add('is-on'); });
+      if (calmo || !('IntersectionObserver' in window)) return;
+
+      secao.addEventListener('pointermove', function (e) {
+        var r = secao.getBoundingClientRect();
+        rastro.tocar((e.clientX - r.left) / r.width, 1 - (e.clientY - r.top) / r.height);
+      }, { passive: true });
+      new IntersectionObserver(function (itens) {
+        visivel = itens[0].isIntersecting;
+        if (visivel && !rodando) { rodando = true; anterior = 0; requestAnimationFrame(quadro); }
+      }).observe(secao);
+    }
+    secoes.forEach(iniciar);
+  })();
+
+  /* ---------- Card da oferta: bordas que brilham na direção do mouse (data-brilho) ----------
+     Grava --brilho-angulo e --brilho-perto no card; ao entrar na tela, o brilho dá uma volta (uma vez). */
+  $$('[data-brilho]').forEach(function (card) {
+    function medir(e) {
+      var r = card.getBoundingClientRect();
+      var cx = r.width / 2, cy = r.height / 2;
+      var dx = e.clientX - r.left - cx, dy = e.clientY - r.top - cy;
+      var ang = (dx || dy) ? Math.atan2(dy, dx) * 180 / Math.PI + 90 : 0;
+      if (ang < 0) ang += 360;
+      var perto = Math.min(Math.max(Math.abs(dx) / cx, Math.abs(dy) / cy), 1);
+      card.style.setProperty('--brilho-angulo', ang.toFixed(1) + 'deg');
+      card.style.setProperty('--brilho-perto', (perto * 100).toFixed(1));
+      card.classList.remove('is-animando');
+    }
+    card.addEventListener('pointermove', medir);
+    if (calmo || !('IntersectionObserver' in window)) return;
+
+    function tween(de, ate, dur, atraso, curva, cada, fim) {
+      setTimeout(function () {
+        var t0 = performance.now();
+        (function passo(t) {
+          var p = Math.min(Math.max((t - t0) / dur, 0), 1);
+          cada(de + (ate - de) * curva(p));
+          if (p < 1) requestAnimationFrame(passo); else if (fim) fim();
+        })(t0);
+      }, atraso);
+    }
+    function saida(x) { return 1 - Math.pow(1 - x, 3); }
+    function entrada(x) { return x * x * x; }
+    function volta() {
+      var a0 = 110, a1 = 465;
+      function angulo(v) { card.style.setProperty('--brilho-angulo', (a0 + (a1 - a0) * v / 100) + 'deg'); }
+      function perto(v) { card.style.setProperty('--brilho-perto', v); }
+      card.classList.add('is-animando');
+      tween(0, 100, 500, 0, saida, perto);
+      tween(0, 50, 1500, 0, entrada, angulo);
+      tween(50, 100, 2250, 1500, saida, angulo);
+      tween(100, 0, 1500, 2500, entrada, perto, function () { card.classList.remove('is-animando'); });
+    }
+    var obs = new IntersectionObserver(function (itens) {
+      if (!itens[0].isIntersecting) return;
+      obs.disconnect();
+      setTimeout(volta, 500);
+    }, { threshold: 0.4 });
+    obs.observe(card);
+  });
+
+  /* ---------- Cursor: ponto + anel (.cursor, criado aqui) ----------
+     Só com mouse (hover + pointer fine). O anel segue o ponto com atraso; com movimento reduzido, segue junto. */
+  (function () {
+    if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    var c = document.createElement('div');
+    c.className = 'cursor'; c.setAttribute('aria-hidden', 'true');
+    c.innerHTML = '<span class="cursor__anel"><i></i></span><span class="cursor__ponto"></span>';
+    document.body.appendChild(c);
+    document.documentElement.classList.add('cursor-ativo');
+    var ponto = c.querySelector('.cursor__ponto'), anel = c.querySelector('.cursor__anel');
+    var mx = -100, my = -100, ax = mx, ay = my, rodando = false;
+    var LINKS = 'a, button, summary, [data-checkout], .vsl';
+    function quadro() {
+      ax += (mx - ax) * (calmo ? 1 : 0.18);
+      ay += (my - ay) * (calmo ? 1 : 0.18);
+      anel.style.transform = 'translate3d(' + ax + 'px,' + ay + 'px,0)';
+      if (Math.abs(mx - ax) > 0.1 || Math.abs(my - ay) > 0.1) requestAnimationFrame(quadro); else rodando = false;
+    }
+    document.addEventListener('mousemove', function (e) {
+      mx = e.clientX; my = e.clientY;
+      ponto.style.transform = 'translate3d(' + mx + 'px,' + my + 'px,0)';
+      c.classList.add('is-on');
+      var alvo = e.target.closest ? e.target : null;
+      c.classList.toggle('is-link', !!(alvo && alvo.closest(LINKS)));
+      c.classList.toggle('is-claro', !!(alvo && alvo.closest('.folha')));
+      if (!rodando) { rodando = true; requestAnimationFrame(quadro); }
+    }, { passive: true });
+    document.addEventListener('mousedown', function () { c.classList.add('is-clique'); });
+    document.addEventListener('mouseup', function () { c.classList.remove('is-clique'); });
+    document.documentElement.addEventListener('mouseleave', function () { c.classList.remove('is-on'); });
+  })();
+})();
 </script>
 <script>
-{
-const vs=[["Menus confusos e controle que ninguém entende","Tela organizada do jeito que a família assiste"],["Pagar por assinatura que ninguém usa","Saber o que já é grátis e o que vale a pena assinar"],["Esperar o filho ter tempo para ajudar","Chamar o Wagner no WhatsApp"],["Descobrir o jogo depois que começou","A programação do mês chega no grupo"],["A TV muda e você fica para trás","A TV muda e alguém te avisa"]];
-document.getElementById('vs').innerHTML=vs.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
-const inc=["Configuração inicial por videochamada","Revisão mensal da TV","Grupo de dicas com a programação","Suporte no WhatsApp"];
-document.getElementById('inc1').innerHTML=document.getElementById('inc2').innerHTML=inc.map(i=>`<li>${i}</li>`).join('');
-const faq=[["É tudo oficial?","Sim. Usamos só canais grátis da própria TV, aplicativos da loja oficial da TV e as suas próprias contas."],["Preciso pagar alguma assinatura?","Não. Primeiro mostramos o que a sua TV já tem de graça. Se você quiser algum streaming pago, ajudamos a assinar na sua conta, e você paga direto ao serviço."],["Como é feita a configuração?","Pelo WhatsApp ou por videochamada. Muitas vezes, só pela marca da TV, o Wagner já indica o aplicativo oficial e resolve à distância. Quando precisa, usamos um acesso remoto: você vê tudo na tela, e ele é desligado no fim."],["Funciona nas minhas 3 TVs?","O Wagner configura até 3 TVs (a segunda e a terceira por + R$ 9,90 por mês cada). Quantas assistem streaming ao mesmo tempo depende do plano da sua conta."],["O que o suporte cobre?","Tudo o que o Wagner configurou: aplicativos, canais e dúvidas de uso. Não cobre defeito do aparelho, queda da internet nem problema do próprio streaming."],["Como eu cancelo?","Pelo mesmo WhatsApp, quando quiser. No plano mensal não há multa. No anual, depois dos 7 dias, não há reembolso: você usa até o fim dos 12 meses."],["Vocês configuram qualquer aparelho?","Só aparelho com o selo da Anatel, como Fire TV Stick, Mi Box ou Chromecast. Aparelho sem selo a gente não configura."],["Como eu pago?","Por cartão de crédito ou Pix. No mensal, você escolhe: cobrança automática no cartão ou Pix todo mês."],["Preciso ter internet?","Sim, para os aplicativos e a maioria dos canais grátis. Os canais da TV aberta digital pegam com antena."],["Depois que eu pago, o que acontece?","Você recebe no e-mail e no WhatsApp as orientações para começar. O Wagner pergunta a marca da sua TV e faz a configuração com você, pelo WhatsApp ou por videochamada."]];
-document.getElementById('faq').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
-const art=(t,k)=>`<svg viewBox="0 0 400 500" role="img" aria-label="Rascunho da imagem: ${t}"><rect width="400" height="500" fill="#0c0b09"/><circle cx="300" cy="120" r="160" fill="#3a2c0b" opacity=".7"/>${k}<rect x="24" y="360" width="352" height="116" rx="18" fill="#e2b13c"/><text x="200" y="408" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="30" fill="#1b1503">${t.split('|')[0]}</text><text x="200" y="446" text-anchor="middle" font-family="Baloo 2" font-weight="700" font-size="24" fill="#1b1503">${t.split('|')[1]||''}</text></svg>`;
-const face=`<g transform="translate(70 60)"><circle cx="90" cy="110" r="62" fill="#f0c9a0"/><path d="M28 104q0-70 62-72q62 2 62 72q-8-36-62-40q-54 4-62 40z" fill="#2b2014"/><circle cx="68" cy="112" r="7" fill="#1b1503"/><circle cx="112" cy="112" r="7" fill="#1b1503"/><path d="M66 140q24 20 48 0" stroke="#1b1503" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M10 300q0-110 80-110t80 110z" fill="#e2b13c"/></g>`;
-const tv=`<g transform="translate(220 70)"><rect width="150" height="100" rx="12" fill="#16140f" stroke="#e2b13c" stroke-width="3"/><rect x="16" y="16" width="34" height="28" rx="6" fill="#e2b13c"/><rect x="58" y="16" width="34" height="28" rx="6" fill="#f4d27a"/><rect x="100" y="16" width="34" height="28" rx="6" fill="#e2b13c"/><rect x="16" y="54" width="34" height="28" rx="6" fill="#f4d27a"/><rect x="58" y="54" width="34" height="28" rx="6" fill="#e2b13c"/><rect x="100" y="54" width="34" height="28" rx="6" fill="#f4d27a"/></g>`;
-const chat=`<g transform="translate(220 190)"><rect width="160" height="70" rx="16" fill="#25d366"/><text x="80" y="44" text-anchor="middle" font-family="Nunito Sans" font-weight="700" font-size="18" fill="#06210f">pode deixar comigo</text></g>`;
-const shield=`<g transform="translate(250 80)"><path d="M60 0l60 22v50q0 60-60 90q-60-30-60-90V22z" fill="#e2b13c"/><path d="M32 80l20 20 38-40" stroke="#1b1503" stroke-width="10" fill="none"/></g>`;
-const ads=[
-["Grátis escondido","Todo mês a sua TV ganha coisa nova de graça: canais, aplicativos, filmes. O problema é que ninguém avisa onde está. A GoldTV configura a sua TV pelo WhatsApp ou por videochamada e todo mês te conta o que chegou. Tudo oficial, na sua conta.","Sua TV tem mais do que você imagina",art("Sua TV tem mais|do que você imagina",face+tv)],
-["Grátis escondido","Antes de pagar mais uma assinatura, descubra o que a sua TV já tem de graça. Pelo WhatsApp ou numa videochamada, o Wagner mostra tudo e organiza a tela do jeito que a sua família assiste. Sem fidelidade e com 7 dias de garantia.","Descubra o que já é grátis na sua TV",art("Descubra o que já é|grátis na sua TV",tv+face)],
-["Filho que ajuda os pais","Seu pai ou sua mãe te liga toda semana por causa da TV? Manda o contato da GoldTV. O Wagner configura a TV, ensina com paciência e fica no WhatsApp para as dúvidas. Você ganha tempo e eles ganham independência.","Manda para o seu pai",art("Manda para|o seu pai",face+chat)],
-["Filho que ajuda os pais","Ajudar com a TV dos pais não precisa virar tarefa de todo domingo. A GoldTV deixa a TV pronta e cuida dela todo mês, por videochamada e WhatsApp. Sem fidelidade.","A TV dos seus pais, pronta e acompanhada",art("A TV dos seus pais,|pronta e acompanhada",face+chat)],
-["Onde passa o jogo","“Wagner, onde vai passar o jogo?” Essa é a pergunta que eu mais ouço. Na GoldTV, a programação do mês chega no grupo: o que estreou, onde passa o jogo e o que chegou de graça. Tudo oficial.","Nunca mais perca o começo do jogo",art("Nunca mais perca|o começo do jogo",face+tv)],
-["Segurança","Deixar alguém mexer na sua TV dá receio, né? Na GoldTV é por videochamada: você vê tudo na tela, o acesso é desligado no fim e nunca pedimos senha de banco. Só aplicativos oficiais, na sua conta.","Ajuda com a TV, com segurança",art("Ajuda com a TV,|com segurança",face+shield)]
-];
-(document.getElementById('ads')||{}).innerHTML=ads.map((a,i)=>`<div><span class="tag">Anúncio ${i+1} · ${a[0]}</span><article class="ad"><div class="hd"><div class="av">GTV</div><div><div class="nm">GoldTV</div><div class="sp">Patrocinado</div></div></div><div class="tx">${a[1]}</div><div class="im"><img src="midia/criativo-e${i+1}.png" alt="Criativo ${i+1}: ${a[2]}" style="width:100%;height:100%;object-fit:cover;display:block"></div><div class="ft"><div><small>WHATSAPP</small><b>${a[2]}</b></div><span class="cta">Enviar mensagem</span></div></article></div>`).join('');
-}
-</script>
-<script>
-// Checkout da Kiwify: links de cada plano
-const CHECKOUT={mensal:'https://pay.kiwify.com.br/bYKFfmL',anual:'https://pay.kiwify.com.br/VKOmFCb'};
-document.querySelectorAll('[data-checkout]').forEach(a=>{const u=CHECKOUT[a.dataset.checkout];if(u){a.href=u;}else{a.href='#planos';}});
+// Medição: origem do visitante guardada 30 dias e repassada ao checkout; ViewContent quando os planos aparecem; InitiateCheckout no clique
+(function(){
+  var CH=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','src','sck'];
+  var q=new URLSearchParams(location.search), achou={};
+  CH.forEach(function(k){var v=q.get(k);if(v)achou[k]=v;});
+  try{
+    if(Object.keys(achou).length){localStorage.setItem('gtv_origem',JSON.stringify({d:achou,t:Date.now()}));}
+    var o=JSON.parse(localStorage.getItem('gtv_origem')||'null');
+    if(o&&Date.now()-o.t<30*864e5){achou=o.d;}else{achou={};}
+  }catch(e){}
+  document.querySelectorAll('[data-checkout]').forEach(function(a){
+    if(a.href.indexOf('pay.kiwify.com.br')>-1&&Object.keys(achou).length){
+      var u=new URL(a.href);Object.keys(achou).forEach(function(k){u.searchParams.set(k,achou[k]);});a.href=u.toString();
+    }
+    a.addEventListener('click',function(){
+      if(window.fbq&&a.href.indexOf('pay.kiwify.com.br')>-1){
+        var anual=a.href.indexOf('VKOmFCb')>-1;
+        fbq('track','InitiateCheckout',{content_name:anual?'GoldTV Anual':'Plano GoldTV Mensal',value:anual?298.80:39.90,currency:'BRL'});
+      }
+    });
+  });
+  var p=document.getElementById('oferta');
+  if(p&&'IntersectionObserver' in window){
+    var ob=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){if(window.fbq)fbq('track','ViewContent',{content_name:'Planos GoldTV',value:39.90,currency:'BRL'});ob.disconnect();}});},{threshold:.3});
+    ob.observe(p);
+  }
+})();
 </script>
 </body>
 </html>
